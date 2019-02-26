@@ -1,0 +1,145 @@
+#!/home/laura/.guix-profile/bin/guile \
+--no-auto-compile -e main -s
+-*- scheme -*-
+!#
+(use-modules (ice-9 format)
+             (ice-9 match)
+             (ice-9 popen)
+             (ice-9 textual-ports)
+             (srfi srfi-1))
+
+;; Delay between displaying two characters
+(define %type-delay 120)
+
+;; Wait some time, e.g. after showing a prompt or before hitting the
+;; return key.  Since we rely on SIGALRM we can't just sleep the whole
+;; time, so chunk it up.
+(define* (hesitate #:optional (ms 500))
+  (let lp ((i (* 100 ms)))
+    (and (positive? i)
+         (usleep 10)
+         (lp (- i 10)))))
+
+(define (read-lines-from-file file)
+  "Open FILE and return a list of strings corresponding to all read
+lines."
+  (call-with-input-file file
+    (lambda (port)
+      (let loop ((line (get-line port))
+                 (lines '()))
+        (if (eof-object? line)
+            (reverse lines)
+            (loop (get-line port)
+                  (cons line lines)))))))
+
+(define (print-char char)
+  "Print a character CHAR after a short delay."
+  (hesitate %type-delay)
+  (format #t "~a" char))
+
+(define (prompt)
+  "Print a shell prompt."
+  (format #t "$ ") (hesitate))
+
+(define (promptRoot)
+  "Print a root shell prompt."
+  (format #t "# ") (hesitate))
+
+(define (run line)
+  "Execute the command in LINE.  Return the output it produced as a
+string."
+  (let* ((in  (open-pipe line OPEN_BOTH))
+         (str (get-string-all in)))
+    (close-pipe in)
+    (display str)))
+
+(define (process line)
+  "Process a LINE."
+  (cond
+   ;; meta command
+   ((string-prefix? "#:" line)
+    (match (string-split (string-drop line 2) #\ )
+      (("sleep" number)
+       (hesitate (string->number number)))
+      (("newline")
+       (newline))
+      (("print" . text)
+       (format #t "~a~%" (string-join text)))
+ 			(("type" wait . text)
+				(prompt)
+       (let ((chars (string->list (string-join text)))
+             (wait (string->number wait)))
+         (for-each print-char chars)
+         (hesitate wait))
+           (format #t "  \n~%"))
+     (("typeRoot" wait . text)
+				(promptRoot)
+       (let ((chars (string->list (string-join text)))
+             (wait (string->number wait)))
+         (for-each print-char chars)
+         (hesitate wait))
+           (format #t " \n~%"))
+     (("typeNoPrompt" wait . text)
+       (let ((chars (string->list (string-join text)))
+             (wait (string->number wait)))
+         (for-each print-char chars)
+         (hesitate wait))
+           (format #t "  \n~%"))
+				 
+       (("say" wait . text)
+       (prompt)
+       (let ((chars (string->list (string-join text)))
+             (wait (string->number wait)))
+         (for-each print-char chars)
+         (hesitate wait)
+
+         ;; Erase line.
+         (let lp ((x (length chars)))
+           (if (zero? x)
+               x
+               (begin
+                 (seek (current-output-port) -1 SEEK_CUR)
+                 (format #t " ")
+                 (seek (current-output-port) -1 SEEK_CUR)
+                 (hesitate (/ %type-delay 2))
+                 (lp (1- x)))))
+         ;; Go to beginning of the line
+         (seek (current-output-port) -2 SEEK_CUR)))))
+   (else
+    (prompt)
+    (for-each print-char (string->list line))
+    (hesitate)
+    (format #t " ⏎~%")
+    (run line))))
+
+
+(define (main args)
+  (define %frame 0)
+  (define %interval 50000)
+  (match args
+    ((_ session-file output-path)
+     (unless (file-exists? output-path) (mkdir output-path))
+     (let ((buffer (open-output-string)))
+       ;; Write snapshot to file
+       (define (snap! . _)
+         (format (current-error-port) ".")
+         (with-output-to-file
+             (format #f  "~a/~a-~4,,,'0@a.txt" output-path (basename session-file) %frame)
+           (lambda () (display (get-output-string buffer))))
+         (set! %frame (1+ %frame)))
+
+       ;; Install timeout handler
+       (sigaction SIGALRM snap! 0)
+       ;; Start timer
+       (setitimer ITIMER_REAL 0 %interval 0 %interval)
+
+       ;; Replay session
+       (parameterize ((current-output-port buffer))
+         (let ((lines (read-lines-from-file session-file)))
+           (for-each process lines)))
+
+       ;; Done!
+       (snap!) (close buffer)))
+    ((self . _)
+     (format (current-error-port)
+             "usage: ~a <session-file>~%" self))))
