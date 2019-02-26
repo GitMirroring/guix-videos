@@ -43,7 +43,7 @@ $(VIDEO)/$(LOCALE_LANG)/slides/%.png: $(VIDEO)/$(LOCALE_LANG)/svgs/%.svg
 #duration uses slides dir so it is OK, just moved svg files
 %.duration: %.mp3
 	duration=`ffprobe -v error -select_streams a:0 -show_entries stream=duration -of default=noprint_wrappers=1:nokey=1 $<`; \
-	echo "file slides/$(notdir $(basename $<)).png\nduration $$duration" > $@;
+	echo -e "file slides/$(notdir $(basename $<)).png\nduration $$duration" > $@;
 
 #create durations.txt = it concatenates duration files that have each each slide in order and repeats the last two lines
 $(VIDEO)/$(LOCALE_LANG)/durations.txt: $(MP3S:.mp3=.duration)  | $(MP3S) $(PNGS)
