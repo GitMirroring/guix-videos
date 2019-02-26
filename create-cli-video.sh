@@ -29,7 +29,7 @@ outDirectory="${videoName}/${locale}/out/"
 errors $#
 rm -rf $outDirectory
 mkdir $outDirectory
-./screen $sessionDirectory $outDirectory
+guile -e main -s ./screen $sessionDirectory $outDirectory
 BACK_PID=$!
 wait $BACK_PID
 make videoCli VIDEO=${videoName} LOCALE_LANG=${locale} NUMBER=${videoNumber}
