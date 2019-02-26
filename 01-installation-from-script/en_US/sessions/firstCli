@@ -1,0 +1,94 @@
+#:sleep 2000
+#:typeRoot 26 wget 
+#:typeNoPrompt 40 https://git.savannah.gnu.org/cgit/guix.git/plain/etc
+#:typeNoPrompt 40 /guix-install.sh
+#:sleep 2000
+#:typeRoot 26 gpg --keyserver pool.sks-keyservers.net --recv-keys 
+#:print 3CE464558A4FDC69DB40CFB090B11993D9AEBB5
+#:sleep 3000
+#:print gpg: key 090B11993D9AEBB5: 124 signatures not checked due to
+#:print missing keys
+#:sleep 1000
+#:print gpg: key 090B11993D9AEBB5: public key "Ludovic Courtès
+#:print <ludo@gnu.org>" imported
+#:sleep 1000
+#:print gpg: no ultimately trusted keys found
+#:sleep 1000
+#:print gpg: Total number processed: 1
+#:sleep 1000
+#:print gpg:               imported: 1
+#:sleep 1000
+#:print gpg:          There is no indication that the signature belongs
+#:print to the owner.
+#:sleep 1000
+#:print Primary key fingerprint: 3CE4 6455 8A84 FDC6 9DB4  0CFB 090B 1199 
+#:print 3D9A EBB
+#:newline
+#:sleep 4000
+#:typeRoot 26 bash guix-install.sh
+#:print  ***                                     ***
+#:print    *************               *************
+#:print      **************           *************
+#:print          ***********         **********
+#:print                ******       ******
+#:print                 *****      ******
+#:print                  *****     *****
+#:print                  ******   *****
+#:print                   *****   *****
+#:print                    ***** *****
+#:print                    ***********
+#:print                     *********
+#:print                      *******
+#:print      _____ _   _ _    _    _____       _
+#:print     / ____| \ | | |  | |  / ____|     (_)
+#:print    | |  __|  \| | |  | | | |  __ _   _ ___  __
+#:print    | | |_ | . ' | |  | | | | |_ | | | | \ \/ /
+#:print    | |__| | |\  | |__| | | |__| | |_| | |>  <
+#:print     \_____|_| \_|\____/   \_____|\__,_|_/_/\_\
+#:newline
+#:print This script installs GNU Guix on your system
+#:newline
+#:sleep 1000
+#:print https://www.gnu.org/software/guix/
+#:sleep 1000
+#:print Press return to continue.
+#:sleep 3000
+#:print Starting installation 
+#:print [ PASS ] verification of required commands completed
+#:print [ INFO ] init system is: systemd
+#:sleep 2000
+#:print [ INFO ] system is x86_64-linux
+#:print [ PASS ] Release for your system: guix-binary-0.16.0.x86_64-linux
+#:sleep 2000
+#:print [ INFO ] Downloading Guix release archive
+#:sleep 2000
+#:print [ PASS ] download completed.
+#:print [ PASS ] Signature is valid.
+#:print [ PASS ] unpacked archive
+#:sleep 2000
+#:print [ INFO ] Installing /var/guix and /gnu...
+#:sleep 1000
+#:print [ INFO ] Linking the root user's profil
+#:print [ PASS ] activated root profile at /root/.config/guix/current
+#:sleep 1000
+#:print [ PASS ] group <guixbuild> created
+#:sleep 1000
+#:print [ PASS ] user added <guixbuilder01 to 10>
+#:print [ PASS ] user added <guixbuilder08>
+#:sleep 1000
+#:print [ PASS ] enabled Guix daemon via systemd
+#:sleep 1000
+#:print [ INFO ] making the guix command available to other users
+#:sleep 11000
+#:print Permit downloading pre-built package binaries from the project's
+#:print build farms? (yes/no)
+#:sleep 8000
+#:typeRoot 55 yes
+#:sleep 8000
+#:print [ PASS ] Authorized public key for hydra.gnu.org and ci.guix.info
+#:sleep 1000
+#:print [ INFO ] cleaning up /tmp/guix.fcv
+#:sleep 2000
+#:print [ PASS ] Guix has successfully  been installed!
+#:print [ INFO ] Run 'info guix' to read the manual.
+#:sleep 7000
