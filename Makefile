@@ -68,7 +68,7 @@ $(NUMBER).clino.$(VIDEO).webm: \
 		-c:a libopus -b:a 192k \
 		-c:v libvpx-vp9 -crf 31 -b:v 0 -pix_fmt gbrp \
 		-threads 4 -shortest -vf fps=30 $(VIDEO)/$(LOCALE_LANG)/videos/$@;
-#		make clean_noCli
+		make clean_noCli
 
 ############################ CREATE CLI VIDEO ########################################################
 
