@@ -4,8 +4,8 @@
 # necessary packages to build the videos plus some
 # convenient ones.
 
-NECESSARY="paps make  imagemagick guile ffmpeg inkscape"
-USEFUL="coreutils which less grep findutils git"
+NECESSARY="paps make imagemagick guile ffmpeg inkscape"
+USEFUL="coreutils which less grep findutils git fontconfig"
 NICE_TO_HAVE="emacs vim"
 
 PACKAGES="$NECESSARY $USEFUL $NICE_TO_HAVE"
