@@ -1,6 +1,17 @@
 * INTRODUCTION
 ################ THIS IS A WIP README, will be improved in the
 following iterations.########################
+---------------------------------------------------------------------------
+
+NOTE: to create the videos run the following scripts, in this order:
+environment.sh
+install-fonts.sh
+And the one inside each video: buildall.sh
+In the latter case, the script will take some time to execute, so please,
+don't cancel it unless you want to stop the video creation.
+Bellow you will find the explanation for each step inside these scripts. 
+
+----------------------------------------------------------------------------
 
 The idea is to help you in the video creation steps. Each video will
  be composed of slide videos showing concepts - a.k.a noCli -
