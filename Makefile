@@ -62,7 +62,7 @@ videoNoCli: $(NUMBER).clino.$(VIDEO).webm
 $(NUMBER).clino.$(VIDEO).webm: \
 	 $(VIDEO)/$(LOCALE_LANG)/durations.txt        \
 	 $(VIDEO)/$(LOCALE_LANG)/audios/all.mp3	
-		ffmpeg -f concat -vsync cfr \
+		ffmpeg -y -f concat -vsync cfr \
 		-i $(VIDEO)/$(LOCALE_LANG)/durations.txt \
 		-i $(VIDEO)/$(LOCALE_LANG)/audios/all.mp3 \
 		-c:a libopus -b:a 192k \
@@ -94,7 +94,7 @@ ifeq ($(SOUNDNAME),)
 	ffmpeg -framerate 20 -pattern_type glob -i '$(VIDEO)/$(LOCALE_LANG)/out/$(SESSION)-*.png' \
 		-c:v libvpx-vp9 -crf 31 -b:v 0 -pix_fmt gbrp -threads 4 $@; 
 else
-	ffmpeg -framerate 20 -pattern_type glob -i '$(VIDEO)/$(LOCALE_LANG)/out/$(SESSION)-*.png' \
+	ffmpeg -y -framerate 20 -pattern_type glob -i '$(VIDEO)/$(LOCALE_LANG)/out/$(SESSION)-*.png' \
 		-i $(VIDEO)/$(LOCALE_LANG)/audios/$(SOUNDNAME).mp3 \
 		-c:a libopus -b:a 192k \
 		-c:v libvpx-vp9 -crf 31 -b:v 0 -pix_fmt gbrp -threads 4 $@; \
@@ -112,13 +112,13 @@ $(VIDEO)/$(LOCALE_LANG)/videos/videos.txt: $(VIDEO)/$(LOCALE_LANG)/videos/*.webm
 	$(foreach O,$(sort $^),$(file >>$@,file $(notdir $O)))
 
 $(VIDEO)/$(LOCALE_LANG)/videos/$(VIDEO).webm: $(VIDEO)/$(LOCALE_LANG)/videos/videos.txt
-	ffmpeg -f concat -i $< -c copy $@; \
+	ffmpeg -y -f concat -i $< -c copy $@; \
 	rm $(VIDEO)/$(LOCALE_LANG)/videos/videos.txt
 
 finalVideoNoSound: $(VIDEO)/$(LOCALE_LANG)/videos/$(VIDEO).noSound.webm
 
 $(VIDEO)/$(LOCALE_LANG)/videos/$(VIDEO).noSound.webm: $(VIDEO)/$(LOCALE_LANG)/videos/videos.txt
-	ffmpeg -f concat -i $< -c copy -an  $@; \
+	ffmpeg -y -f concat -i $< -c copy -an  $@; \
 		 rm $(VIDEO)/$(LOCALE_LANG)/videos/videos.txt
 
 
