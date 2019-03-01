@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/bin/sh
 
 # Script to enter a Guix container which has all
 # necessary packages to build the videos plus some
