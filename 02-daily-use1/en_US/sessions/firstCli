@@ -1,0 +1,65 @@
+#:sleep 3000
+#:type 40 guix package --install hello
+#:sleep 500
+#:print substitute: updating substitutes from 'https://ci.guix.info'...
+#:print  100.0%
+#:print The following package will be installed:
+#:sleep 500
+#:print  hello	2.10	/gnu/store/md2plii4g5sk66wg9cgwc964l3xwhrm9
+#:print -hello-2.10
+#:typeNoPrompt 55 ...........
+#:print 2 packages in profile
+#:sleep 500
+#:print The following environment variable definitions may be needed:
+#:print export PATH="/home/user/.guix-profile/bin${PATH:+:}$PATH"
+#:print $ export PATH="/home/user/.guix-profile/bin${PATH:+:}$PATH"
+#:sleep 6000
+#:type 40 guix package --list-installed
+#:sleep 500
+#:print glibc-locales	2.28	out	/gnu/store/acl2wxzzkkcjv74rlqs
+#:print wdf9p8pwddlm-glibc-locales-2.28
+#:print hello	2.10	out	/gnu/store/md2plii4g5sk66wg9cgwc964l
+#:print 3xwhrm9-hello-2.10
+#:sleep 7000
+#:type 40 guix package --install recutils
+#:sleep 500
+#:print substitute: updating substitutes from 'https://ci.guix.info'
+#:print ... 100.0%
+#:print The following package will be installed:
+#:print recutils	1.7	/gnu/store/khl5kv3ldb3nh7nwz81zil9d5ns
+#:print w91aa-recutils-1.7
+#:typeNoPrompt 55 ...........
+#:print 3 packages in profile
+#:print $ export PATH="/home/user/.guix-profile/bin${PATH:+:}$PATH"
+#:type 40 guix package --remove hello
+#:sleep 500
+#:print The following package will be removed:
+#:print hello	2.10	/gnu/store/md2plii4g5sk66wg9cgwc964l3xwhrm9-
+#:print hello-2.10
+#:sleep 500
+#:print substitute: updating substitutes from 'https://ci.guix.info'
+#:print ... 100.0%
+#:typeNoPrompt 55 ...........
+#:sleep 2000
+#:type 40 guix package --list-generations
+#:sleep 500
+#:print Generation 1	feb 11 2019 19:32:56
+#:sleep 500
+#:print glibc-locales	2.28	out	/gnu/store/acl2wxzzkkcjv74rlq
+#:print swdf9p8pwddlmk-glibc-locales-2.28
+#:sleep 500
+#:print Generation 2	feb 12 2019 19:57:30
+#:sleep 500
+#:print + hello	2.10	out /gnu/store/md2plii4g5sk66wg9cgwc964l3xwhrm9-
+#:print hello-2.10
+#:sleep 500
+#:print Generation 3	feb 12 2019 20:13:25
+#:sleep 500
+#:print + recutils	1.7	out	/gnu/store/khl5kv3ldb3nh7n
+#:print wz81zil9d5nsw91aa-recutils-1.7
+#:sleep 500
+#:print Generation 4	feb 12 2019 20:34:55	(current)
+#:sleep 500
+#:print - hello	2.10	out	/gnu/store/md2plii4g5sk66wg9cgwc964l3x
+#:print whrm9-hello-2.10
+#:sleep 30000

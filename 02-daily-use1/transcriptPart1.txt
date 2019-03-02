@@ -1,0 +1,70 @@
+-8<---------------cut here---------------start------------->8---
+SLIDE 1: (11 secs)
+Welcome to the Guix package manager daily use tutorial. In this
+video we will explain you the main concepts and commands to use GNU Guix.
+-------------------------------------------------------------------
+SLIDE 2: (30 secs)
+Guix package is the command that allows users to install, upgrade or remove
+packages without the need to know how to build them, or have root permission. 
+Each package goes to "the store" and each user has their own profile pointing 
+to their packages. The profile belongs only to them and doesn't 
+interfere with users. Each time a guix package 
+operation is completed, a new generation of the profile is created.
+-------------------------------------------------------------------------
+SLIDE 3 (4 secs)
+Let's start with commands about all this.
+-------------------------------------------------------------------------
+CLI 1 
+First, we are going to see how to install our example package, hello.(5 secs)
+------
+The output is telling us that we have two packages in our profile.
+Let's see which are those packages. (12 sec)
+------
+Now, let's install another package called recutils that is very useful, since 
+it lets us search for packages in a more refined way.(10 secs)
+----
+Here it shows us that we already have three packages in our profile. (5 secs)
+----
+We know that hello package is our "hello world" package, so let's remove it.
+(5 sec)
+-----
+We mentioned that there was something called "generations", 
+let's inspect them.(5 sec)
+-----
+We can see that our profile has four generations:
+In the first one we have our locales, that belong to the configuration of
+our system. 
+The second one shows us the installation of the hello package, and we can
+notice this by the plus next to the package name. 
+Then we installed recutils, so we have our third generation with that one. 
+And our last and current generation is number four, that shows that we have
+removed hello package. (26 secs).
+----
+Something that it is worth mentioning is that if you look at it deeply, each
+package shows its name, and then "out". This means that the package
+can have either only one output, or that we have installed the default one, 
+which in fact sometimes it could even have another name.
+Why would someone separate a package into more than one? 
+For instance, to save space when we don't need some part of it, like the GUI.
+In those cases that word changes, or you have more than one entry in the 
+list apart from the default one.
+(24 sec) 
+------------------------------------------------------------------------
+SLIDE 4: (18 secs)
+Every time you call guix package you are doing a transaction: it is 
+either completed or rolled back, and makes GNU Guix really powerful.
+Also, the last transaction can be rolled back afterwards even if the command was 
+successful. Let's see some examples.
+-------------------------------------------------------------------------
+CLI session 2: (46 secs)
+First, let's check what we have installed.
+Now, we will install emacs and cancel it in the middle.
+We check out packages again... and we can see emacs is not there. 
+Now, let's install it.
+We check our generations, and now we roll back.
+We list our generations again, the current one is number 4 instead of 5, and if
+we keep performing operations from now on number 5 will be overwritten.
+----------------------------------------------------------------------
+SLIDE 7:
+And that's it. For further information please refer to Guix manual.
+-8<---------------cut here---------------start------------->8---
