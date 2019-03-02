@@ -1,0 +1,41 @@
+{>> My recommendations are maked up by CriticMarkup <<}
+-8<---------------cut here---------------start------------->8---
+SLIDE 1: (16 secs)
+Welcome to the Guix package manager daily use tutorial.In this
+video we will explain you more concepts and commands to use GNU Guix.
+Please, watch it after the first part one. You can find it in
+ https://audio.video.gnu.org/guix/everyday-use-part1.webm.
+----------------------------------------------------------------------
+SLIDE 5: (30 secs)
+Guix allows us to upgrade all the packages we have installed or just the 
+specific ones we want, and to which version. Something important to keep in
+ mind is that the upgrade, in case we want the latest version of a package, 
+ matches the latest available in the current Guix version we have installed 
+ in our system. In that way, another command, guix pull, which installs
+ for us the latest Guix version is needed.
+As a consequence, both commands tend to be used together, 
+first calling guix pull and then guix package --upgrade. 
+-----------------------------------------------------------------------
+SLIDE 6: (40 secs)
+Sometimes we need to make extra space in our system. This can be achieved with
+two main commands.
+Fist we run guix package --delete-generations, that if it is
+run without any other options like a pattern, which we will be seeing later in 
+a terminal,it deletes all the previous generations except the 
+current one. 
+Once it is completed, there is no rollback.
+Only after having run the previous command, we can call our garbage collector, 
+with guix gc, and remove those packages that are installed but no more used.  
+-----------------------------------------------------------------------
+CLI session 3:
+First, we will go back to see our generations.
+Now, we will delete only the first and third generation. 
+We check out generations again.
+Lastly, we will delete all our generations, except, of course, the current one.
+We check it.
+And now we can run our garbage collector to free space.
+We can see how much space we have freed.
+-------------------------------------------------------------------
+SLIDE 7: (5 secs)
+And that's it. For further information please refer to Guix manual.
+-8<---------------cut here---------------start------------->8---

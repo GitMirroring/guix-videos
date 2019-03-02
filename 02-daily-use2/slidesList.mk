@@ -1,0 +1,8 @@
+SLIDES1=1 5 6
+
+SESSION1=thirdCli
+SOUNDNAME1=silence1
+
+SLIDES2=7
+
+
