@@ -1,17 +1,18 @@
 #:sleep 3000
-#:type 40 guix package --install hello
-#:sleep 500
+#:type 20 guix package --install hello
+#:sleep 1000
 #:print substitute: updating substitutes from 'https://ci.guix.info'...
-#:print  100.0%
+#:print 100.0%
 #:print The following package will be installed:
-#:sleep 500
-#:print  hello	2.10	/gnu/store/md2plii4g5sk66wg9cgwc964l3xwhrm9
+#:sleep 1000
+#:print hello	2.10	/gnu/store/md2plii4g5sk66wg9cgwc964l3xwhrm9
 #:print -hello-2.10
 #:typeNoPrompt 55 ...........
 #:print 2 packages in profile
-#:sleep 500
+#:sleep 1000
 #:print The following environment variable definitions may be needed:
 #:print export PATH="/home/user/.guix-profile/bin${PATH:+:}$PATH"
+#:sleep 500
 #:print $ export PATH="/home/user/.guix-profile/bin${PATH:+:}$PATH"
 #:sleep 6000
 #:type 40 guix package --list-installed
