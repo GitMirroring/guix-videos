@@ -1,0 +1,74 @@
+#:sleep 2000
+#:type 28 git clone https://git.savannah.gnu.org/git/guix.git
+#:sleep 2000
+#:print Cloning into 'guix'...
+#:sleep 1000
+#:print remote: Counting objects: 233878, done.
+#:sleep 500
+#:print remote: Compressing objects: 100% (53632/53632), done.
+#:sleep 500
+#:print remote: Total 233878 (delta 180032), reused 233139 (delta 179485)
+#:sleep 500
+#:print Receiving objects: 100% (233878/233878), 77.75 MiB | 645.00 KiB/s, done.
+#:sleep 500
+#:print Resolving deltas: 100% (180032/180032), done.
+#:sleep 2000
+#:type 28 cd guix
+#:sleep 4000
+#:type 28 guix environment --pure guix --ad-hoc coreutils findutils which
+#:sleep 1000
+#:print The following derivation will be built:
+#:print  /gnu/store/cdmrhfdddj7bln2hrq5z8dz8qq3j6c06-profile.drv
+#:sleep 500
+#:print 26,8 MB will be downloaded:
+#:sleep 500
+#:print   /gnu/store/7j3941iannrngdvgbclyxid12vds5w9i-make-4.2.1
+#:print  /gnu/store/a4rxl40jr7gmq8bp3dryq4yq67cwkwiw-patch-2.7.6
+#:typeNoPrompt 55 ...............
+#:sleep 500
+#:print The following graft will be made:
+#:print   /gnu/store/ms8rz2b93ririm74l9hsqassad3hzfjv-glib-2.56.3.drv
+#:print The following profile hooks will be built:
+#:print /gnu/store/nd9217wgq86v5jbw2fkjkq76wvjff7ri-manual-database.drv
+#:print /gnu/store/11rmf184hgynjkr9b141dcj2qd9lfycb-ca-certificate-bundle.drv
+#:print /gnu/store/479vjw6db1g82jq60wdk67r0260zk5x8-fonts-dir.drv
+#:print /gnu/store/8mpi3hhns99wa50bn2p8mlg0hpn7w549-xdg-desktop-database.drv
+#:print /gnu/store/99zkd2fnfg332q3l8nqflzagqm2avbyn-info-dir.drv
+#:print /gnu/store/m85bkv1wjx4aqjp5bmgr52d60nbphyg6-glib-schemas.drv
+#:print /gnu/store/xdi3jlsbf436jrq08gl59wqs1n93x7rh-xdg-mime-database.drv
+#:typeNoPrompt 55 ...............
+#:sleep 500
+#:type 28 ./bootstrap
+#:sleep 4000
+#:print + exec autoreconf -v#:print fi
+#:print autoreconf: Entering directory `.'
+#:print autoreconf: running: autopoint --force
+#:print Copying file ABOUT-NLS
+#:print Copying file build-aux/config.rpath
+#:print Copying file m4/codeset.m4
+#:typeNoPrompt 55 ...............
+#:print autoreconf: running: aclocal --force -I m4
+#:print autoreconf: configure.ac: tracing
+#:print autoreconf: running: aclocal --force -I m4
+#:print autoreconf: configure.ac: tracing
+#:typeNoPrompt 55 ...............
+#:print parallel-tests: installing 'build-aux/test-driver'
+#:print autoreconf: Leaving directory `.'
+#:sleep 4000
+#:type 28 ./configure --localstatedir=/var
+#:typeNoPrompt 55 ...............
+#:sleep 4000
+#:type 28 make
+#:typeNoPrompt 55 ...............
+#:sleep 4000
+#:type 28 which guix
+#:sleep 750
+#:print which: no guix in (/gnu/store/ajyx7w....profile/sbin)
+#:sleep 6000
+#:type 28 ./pre-inst-env guix size --help
+#:print Usage: guix size [OPTION]... PACKAGE
+#:print Report the size of PACKAGE and its dependencies.
+#:print  --substitute-urls=URLS
+#:print  fetch substitute from URLS if they are authorized
+#:typeNoPrompt 55 ...............
+#:sleep 6000
