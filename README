@@ -15,7 +15,7 @@ environment.sh
 install-fonts.sh.
 This sets up a development environment.
 
-To build a video in the development envionment run the buildall.sh in the
+To build a video in the development environment run the buildall.sh in the
 video directory.
 
 In the latter case, the script will take some time to execute, so please,
