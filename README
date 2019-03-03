@@ -3,10 +3,21 @@
 following iterations.########################
 ---------------------------------------------------------------------------
 
-NOTE: to create the videos run the following scripts, in this order:
+NOTE: to build the videos run: build-video.sh.
+This script has two modes, if a video directory is supplied as an argument,
+then that video will be build. If no argument is supplied, it will attempt
+to build all videos. If additional top level directories are created in
+the repository, which are not video directories, then this script needs
+to be adjusted.
+
+NOTE: to work on the videos run the following scripts, in this order:
 environment.sh
-install-fonts.sh
-And the one inside each video: buildall.sh
+install-fonts.sh.
+This sets up a development environment.
+
+To build a video in the development envionment run the buildall.sh in the
+video directory.
+
 In the latter case, the script will take some time to execute, so please,
 don't cancel it unless you want to stop the video creation.
 Bellow you will find the explanation for each step inside these scripts. 
