@@ -1,0 +1,72 @@
+-8<---------------cut here---------------start------------->8---
+SLIDE 1: (14 secs)
+Welcome to the Guix package manager tutorial for asking for help. In this
+video you will be shown all the ways in which you could get in touch with us
+in case you need help and which resources are also available for you.
+----------------------------------------------------------------------
+SLIDE 2: (25 secs)
+Guix is a very kind and welcoming community. Whether you are a user, an admin or
+would like to join us, we will do our best to answer all your questions, don't
+be afraid of getting in touch if you need to. We even have a Code of Conduct to
+state this, and that everybody needs to accomplish. The idea is to provide a 
+warm friendly and harassment-free environment for everyone.
+-----------------------------------------------------------------------
+SLIDE 3: (10 secs)
+This is our main site. You can see that our URL is https://gnu.org/s/guix/
+-----------------------------------------------------------------------
+SLIDE 4: (12 secs)
+You have our introductory videos about our documentation
+to help you start learning about some topics, and of course our full 
+documentation that will explain in detail everything you need to know.
+-------------------------------------------------------------------
+SLIDE 5:(19 secs)
+By the end of our site, you will find this section, that states the three main
+ways of getting in touch with other humans when you need help: our IRC channel,
+our help mailing list and our info mailing list. We will be explaining them 
+soon. Please never hesitate of getting in touch.
+-------------------------------------------------------------------
+SLIDE 6: (41 secs)
+If you click "All contact media", you will get more information 
+about ways of reaching us.
+There are two main lists. help-guix and info-guix. The first one is for asking
+for help for whatever you are trying to do, in any of the role you play: user,
+admin or contributor. 
+The second one is very useful because it provides information about the state
+of Guix.
+We strongly recommend you to subscribe to it, so that you know what is 
+happening. Sometimes you will think something is not working and it is just 
+that, for instance, rha some substitutes URL's are temporary unavailable. You will 
+find this kind of information here.
+-------------------------------------------------------------------
+SLIDE 7: (40 secs)
+Here, you can see how GNU mailman looks like, that is the software for managing
+mail discussions,like help-guix, and newsletters, such us info-guix. 
+In this case you can see part of the form you need to fill for registration for
+help-guix. You will be asked for your email address, an optional name, and a
+password. Then you confirm your subscription and that's it.If you take a deeply 
+look, you may notice that, behind About subtitle, there is link to 
+Help-Guix-Archives.If you click there, you can find previous mails asking for
+help, and search them too.
+As regards info-guix, the mailman is very similar. 
+-------------------------------------------------------------------
+SLIDE 8: (33 secs)
+Let's start with our IRC channel. Here, you can see, again taken from our site,
+that it explains that it is the main way of having a real time answer to any 
+issue you might be facing. You can use the chat widget or an IRC client, 
+that is up to you. Please, do not feel intimidated by the number of people 
+online, we are here to help you. Even if you don't know very well how to ask for
+t help, we will ask you for more details. Everybody has different 
+ skills and we are all human, there are no silly questions. 
+-------------------------------------------------------------------
+SLIDE 9: (32 secs )
+Our IRC channel is hosted in freenode. Here you have the official documentation
+about it, you can explore it if you want to. Our conversations are logged,
+but again, please, don't feel intimidated by that. Something important is that
+you have to register to freenode, and log in everytime you connect to show it
+is you, and if you don't use your nickname for a long time, it tends to expire. 
+These are freenode policies and they are explained in their site, even the
+commands you need to use for working. 
+-------------------------------------------------------------------
+SLIDE 10: (5 secs)
+And that's it. For further information please refer to Guix manual.
+-8<---------------cut here---------------start------------->8--
