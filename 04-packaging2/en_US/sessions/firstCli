@@ -1,0 +1,33 @@
+#:sleep 3000
+#:type 28 guix package --search aspi | recsel -p name
+#:sleep 3000
+#:print name: python2-service-identity
+#:newline
+#:print name: python-service-identity
+#:sleep 3000
+#:newline
+#:type 28 guix import cran aspi
+#:sleep 5000
+#:print Starting download of /tmp/guix-file.6CxpgC
+#:print From http://cran.r-project.org/src/contrib/aspi_0.2.0.tar.gz...
+#:print 
+#:print (package
+#:print   (name "r-aspi")
+#:print   (version "0.2.0")
+#:print   (source
+#:print     (origin
+#:print       (method url-fetch)
+#:print       (uri (cran-uri "aspi" version))
+#:print       (sha256
+#:print         (base32
+#:print          "0rhvxw243vvdv3hxa6pi343gcjc2cbxq1jzqirl9k1l4i3897l87"))))
+#:print   (build-system r-build-system)
+#:print   (home-page
+#:print     "https://cran.r-project.org/web/packages/aspi")
+#:print   (synopsis
+#:print     "Analysis of Symmetry of Parasitic Infections")
+#:print   (description
+#:print     "Tools for the analysis and visualization of bilateral
+#:print 		asymmetry in parasitic infections.")
+#:print   (license gpl3))
+#:sleep 14000

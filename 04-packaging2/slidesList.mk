@@ -1,0 +1,11 @@
+SLIDES1=1 2 3 4 5
+
+SESSION1=firstCli
+SOUNDNAME1=silence1
+
+SLIDES2=6 7 8 9
+
+SESSION2=secondCli
+SOUNDNAME2=silence1
+
+SLIDES3=10

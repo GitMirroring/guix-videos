@@ -1,0 +1,68 @@
+-8<---------------cut here--------------start------------->8---
+SLIDE 1: (18 secs)
+Welcome to the Guix packaging tutorial. In this second video, we will show you
+how to create a package from a template. Please, recall watching the first one
+from the series to learn how to create a packaging environment, since we are
+going to assume you are in already inside it. 
+---------------------------------------------------------------------
+SLIDE 2: (28 secs)
+We are going to show you how to create an R programming language package,
+ which are very useful for our community.
+The steps for creating our package involve:
+First, getting into our already created environment.
+Then, finding an R package that is not already packaged.
+After that, packaging it by downloading its template.
+And lastly, checking that it works properly and then sending it as a patch.
+-----------------------------------------------------------------------
+SLIDE 3:(21 secs)
+We are going to package an R programming language package called aspi, that we
+can find in a website called CRAN. CRAN is the site where you will find all the
+information about the R programming language, including its packages. 
+Here, you can see the information provided by the site about the aspi package.
+-----------------------------------------------------------------------
+SLIDE 4: (13 secs)
+This is our packaging algorithm. First, we have to choose what to package. Then,
+we need to check if it is already packaged. If it is, we have to look for
+another one. But, if it isn't we can use a command called guix import, which
+allows us to create a package definition or template from some repositories, 
+such as CRAN.
+--------------------------------------------------------------------------------
+SLIDE 5:(10 secs)
+Let's see some of this in action.
+------------------------------------------------------------------------
+CLI 1:
+Our first step is checking if aspi is already packaged. We will show only the 
+packages name, since it should appear there.
+The output says it is not, so we are going to see how we should import the
+template. Since we have a CRAN importer, we just run the command adding the
+importer name and the package. Something that you should bear in mind is that
+the package name is looked up in the description field of the CRAN website for
+that package.
+-------------------------------------------------------------------------
+SLIDE 6 (12 secs)
+After getting our template, there are some steps that we have to follow. 
+Appending it to CRAN scheme file, making some minor changes 
+and testing that it builds correctly.
+-------------------------------------------------------------------------
+SLIDE 7(12 secs)
+Here, we are appending our package to the cran scheme file.
+See that we left only capitalized the fist word of the synopsis and added 
+the + by the end of the license.
+----------------------------------------------------------------------
+SLIDE 8 (4 secs)
+We also have to add to the same file our Copyright information with the year
+in which we started editing it, our name and mail. 
+----------------------------------------------------------------------
+SLIDE 9 (5 secs)
+We will see now how to test that our package works!
+------------------------------------------------------------------------
+CLI 2:
+The command that builds a package is guix build. Recall that we are running
+everything in our environment. 
+The output is telling us that it was built successfully. But let's watch 
+the next video to see how to go on.
+-------------------------------------------------------------------------
+SLIDE 10 (5 secs)
+And that's is. For further information please refer to Guix manual.
+-8<---------------cut here---------------end------------->8---
+
