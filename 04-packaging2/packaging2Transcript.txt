@@ -41,7 +41,8 @@ that package.
 -------------------------------------------------------------------------
 SLIDE 6 (12 secs)
 After getting our template, there are some steps that we have to follow. 
-Appending it to CRAN scheme file, making some minor changes 
+Creating a new git branch so that we don't pollute master, 
+appending it to CRAN scheme file, making some minor changes,
 and testing that it builds correctly.
 -------------------------------------------------------------------------
 SLIDE 7(12 secs)
