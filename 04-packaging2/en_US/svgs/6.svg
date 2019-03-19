@@ -16,7 +16,7 @@
    version="1.1"
    id="svg8"
    inkscape:version="0.92.3 (2405546, 2018-03-11)"
-   sodipodi:docname="9.svg">
+   sodipodi:docname="6.svg">
   <defs
      id="defs2">
     <marker
@@ -171,7 +171,7 @@
     <color-profile
        name="Artifex-PS-CMYK-Profile"
        xlink:href="/usr/share/color/icc/ghostscript/ps_cmyk.icc"
-       id="color-profile32" />
+       id="color-profile31" />
     <clipPath
        id="clipPath4501"
        clipPathUnits="userSpaceOnUse">
@@ -455,7 +455,7 @@
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
      inkscape:zoom="0.35000001"
-     inkscape:cx="903.1973"
+     inkscape:cx="1230.5448"
      inkscape:cy="454.02182"
      inkscape:document-units="px"
      inkscape:current-layer="layer1"
@@ -553,7 +553,7 @@
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:42.33333206px;font-family:'League Gothic';-inkscape-font-specification:'League Gothic';fill:#232323;fill-opacity:1;stroke-width:0.26458335">Next steps</tspan></text>
     <g
        id="g1010"
-       transform="matrix(0.69378281,0,0,0.59559199,-4.0219179,59.875011)">
+       transform="matrix(0.69378281,0,0,0.59559199,3.9155805,92.154185)">
       <path
          inkscape:connector-curvature="0"
          id="path973"
@@ -568,59 +568,72 @@
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;font-size:21.16666794px;line-height:1.25;font-family:sans-serif;text-align:center;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#ffbf2d;fill-opacity:1;stroke:none;stroke-width:0.26458335"
-       x="242.19069"
-       y="112.95203"
+       x="227.68513"
+       y="144.70189"
        id="text978"
        inkscape:transform-center-x="69.490078"
        inkscape:transform-center-y="-9.6217031"><tspan
          sodipodi:role="line"
          id="tspan976"
-         x="242.19069"
-         y="112.95203"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:31.75px;font-family:'League Gothic';-inkscape-font-specification:'League Gothic';fill:#ffbf2d;fill-opacity:1;stroke-width:0.26458335"><tspan
-   style="font-size:31.75px;fill:#ffffff"
+         x="227.68513"
+         y="144.70189"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:28.22222328px;font-family:'League Gothic';-inkscape-font-specification:'League Gothic';fill:#ffbf2d;fill-opacity:1;stroke-width:0.26458335"><tspan
+   style="font-size:28.22222328px;fill:#ffffff"
    id="tspan980">open with text editor</tspan> gnu/packages/cran.scm <tspan
-   style="font-size:31.75px;fill:#ffffff"
+   style="font-size:28.22222328px;fill:#ffffff"
    id="tspan982">file</tspan></tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;font-size:21.16666794px;line-height:1.25;font-family:sans-serif;text-align:center;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.26458335"
        x="239.95009"
-       y="158.50912"
+       y="186.02562"
        id="text986"><tspan
          sodipodi:role="line"
          id="tspan984"
          x="239.95009"
-         y="158.50912"
+         y="186.02562"
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:19.40277863px;font-family:'Droid Serif';-inkscape-font-specification:'Droid Serif';fill:#ffffff;stroke-width:0.26458335">1) append our package with tweaks</tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;font-size:21.16666603px;line-height:1.25;font-family:sans-serif;text-align:center;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.26458335"
        x="262.43192"
-       y="191.89754"
+       y="209.88916"
        id="text986-2"><tspan
          sodipodi:role="line"
          id="tspan984-8"
          x="262.43192"
-         y="191.89754"
+         y="209.88916"
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:19.40277863px;font-family:'Droid Serif';-inkscape-font-specification:'Droid Serif';fill:#ffffff;stroke-width:0.26458335">2) add your info to the Copyright section</tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;font-size:21.16666603px;line-height:1.25;font-family:sans-serif;text-align:center;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#ffbf2d;fill-opacity:1;stroke:none;stroke-width:0.26458335"
        x="111.64064"
-       y="252.70341"
+       y="247.41148"
        id="text978-3"
        inkscape:transform-center-x="69.490078"
        inkscape:transform-center-y="-9.6217031"><tspan
          sodipodi:role="line"
          id="tspan976-6"
          x="111.64064"
-         y="252.70341"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:31.75px;font-family:'League Gothic';-inkscape-font-specification:'League Gothic';fill:#ffbf2d;fill-opacity:1;stroke-width:0.26458335"><tspan
-   style="fill:#ffffff"
+         y="247.41148"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:28.22222328px;font-family:'League Gothic';-inkscape-font-specification:'League Gothic';fill:#ffbf2d;fill-opacity:1;stroke-width:0.26458335"><tspan
+   style="font-size:28.22222328px;fill:#ffffff"
    id="tspan1012">test if </tspan>r-aspi <tspan
-   style="fill:#ffffff"
+   style="font-size:28.22222328px;fill:#ffffff"
    id="tspan1014">builds!</tspan></tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:21.16666603px;line-height:1.25;font-family:sans-serif;text-align:center;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#ffbf2d;fill-opacity:1;stroke:none;stroke-width:0.26458335"
+       x="173.2244"
+       y="107.56058"
+       id="text978-36"
+       inkscape:transform-center-x="69.490078"
+       inkscape:transform-center-y="-9.6217031"><tspan
+         sodipodi:role="line"
+         id="tspan976-7"
+         x="173.2244"
+         y="107.56058"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:28.22222328px;font-family:'League Gothic';-inkscape-font-specification:'League Gothic';fill:#ffffff;fill-opacity:1;stroke-width:0.26458335">create a new git branch for  working</tspan></text>
   </g>
   <style
      id="style10850"
