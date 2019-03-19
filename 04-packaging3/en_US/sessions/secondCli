@@ -1,0 +1,38 @@
+#:sleep 3000
+#:type 30 ./pre-inst-env guix lint r-aspi
+#:print fetching CVE database for 2019...
+#:sleep 500
+#:print fetching CVE database for 2018...
+#:sleep 500
+#:print fetching CVE database for 2017...
+#:sleep 1000
+#:type 30 ./pre-inst-env guix size r-aspi
+#:sleep 500
+#:print store item                                                       
+#:print /gnu/store/9ikcxi7r7ga584mwcqyzcgdkgm3zq8vx-r-aspi-0.2.0
+#:sleep 500
+#:print total
+#:print 0.1 
+#:sleep 500
+#:print self
+#:print 0.1 100.0%
+#:print total: 0.1 MiB
+#:sleep 1000
+#:type 30 ./pre-inst-env guix refresh --list-dependent r-aspi
+#:sleep 500
+#:print No dependents other than itself: r-aspi@0.2.0
+#:type 30 ./pre-inst-env guix build --rounds=2 r-aspi
+#:sleep 500
+#:print /gnu/store/9ikcxi7r7ga584mwcqyzcgdkgm3zq8vx-r-aspi-0.2.0
+#:sleep 1000
+#:type 30 etc/indent-code.el r-aspi
+#:sleep 500
+#:print Loading /home/user/.guix-profile/share/emacs/site-lisp/gettext
+#:print -autoloads.el (source)...
+#:sleep 500
+#:print Indenting region...
+#:sleep 500
+#:print Indenting region...done
+#:sleep 500
+#:print Done!
+#:sleep 4000

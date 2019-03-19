@@ -1,0 +1,16 @@
+SLIDES1=1 2
+
+SESSION1=firstCli
+SOUNDNAME1=silence1
+
+SLIDES2=3 4 5
+
+SESSION2=secondCli
+SOUNDNAME2=silence1
+
+SLIDES3=6 7
+
+SESSION3=thirdCli
+SOUNDNAME3=silence1
+
+SLIDES4=8 9

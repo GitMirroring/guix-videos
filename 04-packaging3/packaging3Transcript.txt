@@ -1,0 +1,69 @@
+-8<---------------cut here---------------start------------->8---
+SLIDE 1:(16 sec)
+Welcome to the Guix packaging tutorial. This is the last video
+from the series, please watch the two others before this one.
+We will show you how to check that our package is correctly 
+created and how to send it as a patch to Guix community.
+-------------------------------------------------------------------
+SLIDE 2: (19 sec)
+There are several steps. We will first check if our package builds successfully.
+Recall we did this in the previous video.  
+After that, we will prepare it for sending it.
+And our last steps consist of creating a patch, testing it, and sending it to 
+Guix community.
+------------------------------------------------------------------
+CLI 1: same as CLI 2 from packaging2.
+This is how we checked that our package built successfully in the previous
+video.
+-------------------------------------------------------------------
+SLIDE 3: ( sec)
+This is a general guide for packaging not only simple R programming language
+packages like aspi. We will fully follow it. 
+In some cases, you will need to verify the authenticity of the archive, if one
+of the authors provides a cryptographic signature, as well as create an
+adequate synopsis and description. These steps don't apply to our package. 
+The next step is running guix lint, which runs checks to avoid common mistakes
+in packages definitions.
+After that, we run guix size, which lets us know the disk size of our package,
+and is mostly used for big packages with multiple outputs.
+--------------------------------------------------------------------------- 
+SLIDE 4:
+Then, sometimes we will need to run guix refresh --list-dependent with our 
+package, to see if packages that depend on ours are affected by ours.
+We need to run guix build with two round to test if the package’s build process
+is deterministic. We can even compare this output with the one of our first
+built.
+If you have to write the documentation, please use gender neutral vocabulary.
+Lastly, you need to check that the code has the appropriate format.
+-------------------------------------------------------------------
+SLIDE 5:
+Let's see how all this works.
+-------------------------------------------------------------------
+CLI 2: (6 secs)
+Here, we can see all the commands we have just talked about and their 
+outputs.
+
+------------------------------------------------------------ 
+SLIDE 6:
+We have already checked our patch. Now we have to create it. 
+We first create a new branch so that it does not interfere with master
+Then we run git format-patch and we suggest you storing the patch som (23)ewhere
+outside our root directory.
+Lastly, we apply our patch locally to test that it works. 
+---------------------------------------------------------
+SLIDE 7:(4 sec)
+Let's see the commands for patching. 
+---------------------------------------------------------
+CLI 3:(12 sec)
+First, we git add and commit, then we create 
+the patch in our home directory, and lastly we test it locally by creating 
+an new branch. Then we are ready to send it. 
+directory, 
+---------------------------------------------------------
+SLIDE 8: (10 sec)
+After checking that our patch is correct, we have to send it to
+guix-patches@gnu.org.
+---------------------------------------------------------
+SLIDE 9: (5 sec)
+And that's is. For further information please refer to Guix manual.
+-8<---------------cut here---------------end------------->8---
