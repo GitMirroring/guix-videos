@@ -1,5 +1,6 @@
-#:sleep 1000
-#:type 28 ./pre-inst-env guix build r-aspi 
+#:sleep 3000
+#:type 28 git checkout -b working-branch
+#:type 23 ./pre-inst-env guix build r-aspi 
 #:newline
 #:sleep 2000
 #:print substitute:updating substitutes from 
