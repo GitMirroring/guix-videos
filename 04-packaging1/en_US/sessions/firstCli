@@ -15,7 +15,7 @@
 #:sleep 2000
 #:type 28 cd guix
 #:sleep 4000
-#:type 28 guix environment --pure guix --ad-hoc coreutils findutils which
+#:type 28 guix environment --pure guix --ad-hoc coreutils findutils which git
 #:sleep 1000
 #:print The following derivation will be built:
 #:print  /gnu/store/cdmrhfdddj7bln2hrq5z8dz8qq3j6c06-profile.drv
