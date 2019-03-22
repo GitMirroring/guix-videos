@@ -1,72 +1,91 @@
 -8<---------------cut here---------------start------------->8---
 SLIDE 1: (14 secs)
-Welcome to the Guix package manager tutorial for asking for help. In this
-video you will be shown all the ways in which you could get in touch with us
-in case you need help and which resources are also available for you.
+
+Welcome to the 'Asking for Help' tutorial for the Guix package
+manager.  In this video you will be shown all the ways in which you
+can get in touch with us in case you need help and also which
+resources are available to you.
 ----------------------------------------------------------------------
 SLIDE 2: (25 secs)
-Guix is a very kind and welcoming community. Whether you are a user, an admin or
-would like to join us, we will do our best to answer all your questions, don't
-be afraid of getting in touch if you need to. We even have a Code of Conduct to
-state this, and that everybody needs to accomplish. The idea is to provide a 
-warm friendly and harassment-free environment for everyone.
+
+Guix is a very kind and welcoming community.  Whether you are an
+existing user, an administrator or would like to come and join us we
+will do our best to answer all of your questions.  Don't be afraid to
+get in touch if you need to.  We even have a Code of Conduct to ensure
+good etiquette.  Everybody in the community needs to respect this. The
+idea is to provide a warm, friendly and harassment-free environment
+for everyone.
 -----------------------------------------------------------------------
 SLIDE 3: (10 secs)
-This is our main site. You can see that our URL is https://gnu.org/s/guix/
+
+This is our main site. You can see that our URL is
+https://gnu.org/s/guix/
 -----------------------------------------------------------------------
 SLIDE 4: (12 secs)
-You have our introductory videos about our documentation
-to help you start learning about some topics, and of course our full 
-documentation that will explain in detail everything you need to know.
+
+You have our introductory videos to help you start learning about
+particular topics and of course our full documentation that will
+explain in detail everything else that you need to know.
 -------------------------------------------------------------------
 SLIDE 5:(19 secs)
-By the end of our site, you will find this section, that states the three main
-ways of getting in touch with other humans when you need help: our IRC channel,
-our help mailing list and our info mailing list. We will be explaining them 
-soon. Please never hesitate of getting in touch.
+
+In the top-level menu of our website you will find the Help section
+that states the three main ways of getting in touch with other humans
+when you need help: our IRC channel, our Help mailing list and our
+Info mailing list. We will be explaining them soon. Please never
+hesitate to get in touch.
 -------------------------------------------------------------------
 SLIDE 6: (41 secs)
-If you click "All contact media", you will get more information 
-about ways of reaching us.
-There are two main lists. help-guix and info-guix. The first one is for asking
-for help for whatever you are trying to do, in any of the role you play: user,
-admin or contributor. 
-The second one is very useful because it provides information about the state
-of Guix.
-We strongly recommend you to subscribe to it, so that you know what is 
-happening. Sometimes you will think something is not working and it is just 
-that, for instance, rha some substitutes URL's are temporary unavailable. You will 
-find this kind of information here.
+
+If you click "See all lists" you will get more information about ways
+of reaching us.  There are two main lists; help-guix and info-guix.
+The first one is for asking for help in accomplishing whatever you are
+trying to do, in any of the roles that you play: user, administrator
+or contributor.  The second one is very useful because it provides
+information about the state of Guix.  We strongly recommend that you
+subscribe to it so that you know what is happening.  Sometimes you
+might think that a part of the system is not working but it turns out
+to be something simple.  For instance, that a URL for a substitute
+server is temporary unavailable.  You will find this kind of
+information on the info-guix mailing list.
 -------------------------------------------------------------------
 SLIDE 7: (40 secs)
-Here, you can see how GNU mailman looks like, that is the software for managing
-mail discussions,like help-guix, and newsletters, such us info-guix. 
-In this case you can see part of the form you need to fill for registration for
-help-guix. You will be asked for your email address, an optional name, and a
-password. Then you confirm your subscription and that's it.If you take a deeply 
-look, you may notice that, behind About subtitle, there is link to 
-Help-Guix-Archives.If you click there, you can find previous mails asking for
-help, and search them too.
-As regards info-guix, the mailman is very similar. 
+
+Here you can see what GNU mailman looks like. That is the software for
+managing mail discussions like help-guix and newsletters such us
+info-guix.  In this view you can see part of the form you need to fill
+in for registration for help-guix. You will be asked for your email
+address, your (optional) name and a password. Then you confirm your
+subscription and that's it.  If you take a deeper look you may notice
+that beneath the 'About' subtitle there is link to Help-Guix-Archives.
+If you click there you can find previous mails asking for help.  You
+can search through them too.  The mailman interface to info-guix is
+very similar.
 -------------------------------------------------------------------
 SLIDE 8: (33 secs)
-Let's start with our IRC channel. Here, you can see, again taken from our site,
-that it explains that it is the main way of having a real time answer to any 
-issue you might be facing. You can use the chat widget or an IRC client, 
-that is up to you. Please, do not feel intimidated by the number of people 
-online, we are here to help you. Even if you don't know very well how to ask for
-t help, we will ask you for more details. Everybody has different 
- skills and we are all human, there are no silly questions. 
+
+Let's take a look at our IRC channel.  You can see from this view that
+the IRC channel provides a means of having a real time answer to any
+issue that you might be facing.  You can use the chat widget or an IRC
+client.  That is up to you.  Please do not feel intimidated by the
+number of people online.  We are here to help you.  Even if you don't
+know exactly how to ask for help we will ask you for more details.
+Everybody has different skills and we are all human.  There are no
+silly questions.
 -------------------------------------------------------------------
 SLIDE 9: (32 secs )
-Our IRC channel is hosted in freenode. Here you have the official documentation
-about it, you can explore it if you want to. Our conversations are logged,
-but again, please, don't feel intimidated by that. Something important is that
-you have to register to freenode, and log in everytime you connect to show it
-is you, and if you don't use your nickname for a long time, it tends to expire. 
-These are freenode policies and they are explained in their site, even the
-commands you need to use for working. 
+
+Our IRC channel is hosted on the freenode chat network. You can
+explore the freenode documentation on their website.  Be aware that
+our conversations are logged and the history of conversations can be
+searched.  It is necessary to register on freenode and to log in
+everytime you connect to show it is you.  If you don't use your
+nickname for a long time it will expire.  These are freenode policies.
+The policies are explained on their website together with the Channel
+guidelines for chatting.
 -------------------------------------------------------------------
 SLIDE 10: (5 secs)
-And that's it. For further information please refer to Guix manual.
+
+And that's it.  For further information please refer to the Guix
+manual.
 -8<---------------cut here---------------start------------->8--
