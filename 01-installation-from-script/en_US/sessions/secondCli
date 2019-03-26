@@ -11,7 +11,7 @@
 #:print The following environment variable definitions may be needed:
 #:sleep 1000
 #:print export PATH="/root/.guix-profile/bin${PATH:+:}$PATH"
-#:print export PATH="/root/.guix-profile/bin${PATH:+:}$PATH"
+#:print $ export PATH="/root/.guix-profile/bin${PATH:+:}$PATH"
 #:sleep 5000
 #:type 28 hello
 #:sleep 1000
