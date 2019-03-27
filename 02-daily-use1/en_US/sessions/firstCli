@@ -32,6 +32,7 @@
 #:typeNoPrompt 55 ...........
 #:print 3 packages in profile
 #:print $ export PATH="/home/user/.guix-profile/bin${PATH:+:}$PATH"
+#:sleep 2000
 #:type 40 guix package --remove hello
 #:sleep 500
 #:print The following package will be removed:
