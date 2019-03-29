@@ -30,7 +30,7 @@ can use our existing installation of Guix!  This means that we are
 starting a new shell where all the dependencies and environment
 variables are set up.
 
-We add the '--pure' option to unset all the environmental variables we
+We add the '--pure' option to unset all the environment variables we
 might have in the parent shell and '--ad-hoc' for using extra packages
 and tools.
 
