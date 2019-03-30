@@ -12,11 +12,11 @@
 #:print Receiving objects: 100% (233878/233878), 77.75 MiB | 645.00 KiB/s, done.
 #:sleep 500
 #:print Resolving deltas: 100% (180032/180032), done.
-#:sleep 2000
+#:sleep 500
 #:type 28 cd guix
 #:sleep 4000
-#:type 28 guix environment --pure guix --ad-hoc coreutils findutils which git
-#:sleep 1000
+#:type 28 guix environment --pure guix --ad-hoc coreutils findutils which
+#:sleep 11000
 #:print The following derivation will be built:
 #:print  /gnu/store/cdmrhfdddj7bln2hrq5z8dz8qq3j6c06-profile.drv
 #:sleep 500
@@ -37,7 +37,7 @@
 #:print /gnu/store/m85bkv1wjx4aqjp5bmgr52d60nbphyg6-glib-schemas.drv
 #:print /gnu/store/xdi3jlsbf436jrq08gl59wqs1n93x7rh-xdg-mime-database.drv
 #:typeNoPrompt 55 ...............
-#:sleep 500
+#:sleep 1500
 #:type 28 ./bootstrap
 #:sleep 4000
 #:print + exec autoreconf -v#:print fi
@@ -60,7 +60,7 @@
 #:sleep 4000
 #:type 28 make
 #:typeNoPrompt 55 ...............
-#:sleep 4000
+#:sleep 18000
 #:type 28 which guix
 #:sleep 750
 #:print which: no guix in (/gnu/store/ajyx7w....profile/sbin)

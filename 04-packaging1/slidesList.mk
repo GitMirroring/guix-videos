@@ -1,7 +1,7 @@
 SLIDES1=1 2 3 
 
 SESSION1=firstCli
-SOUNDNAME1=silence1
+SOUNDNAME1=cli1
 
 SLIDES2=4
 
