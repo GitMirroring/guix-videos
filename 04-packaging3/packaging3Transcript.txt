@@ -1,69 +1,102 @@
 -8<---------------cut here---------------start------------->8---
 SLIDE 1:(16 sec)
-Welcome to the Guix packaging tutorial. This is the last video
-from the series, please watch the two others before this one.
-We will show you how to check that our package is correctly 
-created and how to send it as a patch to Guix community.
+
+Welcome to the Third Packaging Tutorial for the Guix package manager.
+This is the last video in the packaging series.  Please watch the
+other two in the series before this one.  We will show you how to
+check that our new package is correctly defined and how to send it in
+as a patch to the Guix community.
 -------------------------------------------------------------------
 SLIDE 2: (19 sec)
-There are several steps. We will first check if our package builds successfully.
-Recall we did this in the previous video.  
-After that, we will prepare it for sending it.
-And our last steps consist of creating a patch, testing it, and sending it to 
-Guix community.
+
+There are several steps.  We will first check to see whether our
+package builds successfully.  Recall how we did this in the previous
+video.  After that we will prepare to send it.  And our last steps
+consist of creating a patch, testing it, and submitting it for review.
 ------------------------------------------------------------------
+
 CLI 1: same as CLI 2 from packaging2.
-This is how we checked that our package built successfully in the previous
-video.
+
+This is how we checked that our package built successfully in the
+previous video.
 -------------------------------------------------------------------
 SLIDE 3: ( sec)
-This is a general guide for packaging not only simple R programming language
-packages like aspi. We will fully follow it. 
-In some cases, you will need to verify the authenticity of the archive, if one
-of the authors provides a cryptographic signature, as well as create an
-adequate synopsis and description. These steps don't apply to our package. 
-The next step is running guix lint, which runs checks to avoid common mistakes
-in packages definitions.
-After that, we run guix size, which lets us know the disk size of our package,
-and is mostly used for big packages with multiple outputs.
---------------------------------------------------------------------------- 
+
+This is a general guide for packaging not only for simple R
+programming language packages like aspi but also for more complex
+cases.  We will describe each step.  In some cases you will need to
+verify the authenticity of the archive and check whether the author
+provides a cryptographic signature.  Every package must have adequate
+entries for the synopsis and description fields. For our aspi package
+these steps were completed automatically by the 'guix import' command.
+
+The next step is running 'guix lint' which runs checks to avoid common
+mistakes in package definitions.  After that we run 'guix size' which
+lets us know the disk usage of our package.  This is often useful for
+big packages with multiple outputs.
+---------------------------------------------------------------------------
 SLIDE 4:
-Then, sometimes we will need to run guix refresh --list-dependent with our 
-package, to see if packages that depend on ours are affected by ours.
-We need to run guix build with two round to test if the package’s build process
-is deterministic. We can even compare this output with the one of our first
-built.
-If you have to write the documentation, please use gender neutral vocabulary.
-Lastly, you need to check that the code has the appropriate format.
+
+It is good practice to run 'guix refresh --list-dependent' for a new
+package to see whether there are any dependent packages that need to
+be rebuilt.
+
+We run 'guix build' with two round to test that the package’s build
+process is deterministic.  An error is reported if this is not the
+case.  We can also compare this output with the ootput from our first
+build.
+
+If you have to write documentation for the package please use gender
+neutral vocabulary.
+
+Lastly you need to check that the code formatting is consistent with
+the rest of the Guix code.  A lisp script for emacs, indent-code.el,
+is provided for this purpose.
 -------------------------------------------------------------------
 SLIDE 5:
+
 Let's see how all this works.
 -------------------------------------------------------------------
 CLI 2: (6 secs)
-Here, we can see all the commands we have just talked about and their 
-outputs.
 
+Here we can see all the commands we have just talked about and their
+outputs.
 ------------------------------------------------------------ 
 SLIDE 6:
-We have already checked our patch. Now we have to create it. 
-We first create a new branch so that it does not interfere with master
-Then we run git format-patch and we suggest you storing the patch som (23)ewhere
-outside our root directory.
-Lastly, we apply our patch locally to test that it works. 
----------------------------------------------------------
+
+We have already created our package definition. Now we have to create
+a patch so that the new definition can be incorporated into the main
+Guix code.  We first create a new branch so that it does not interfere
+with the master branch.  Then we run 'git format-patch' and we suggest
+that you store the patch in a convenient location such as your home
+directory.
+
+Lastly we apply our patch locally to check that we have not introduced
+any errors.  If we have we can correct them safely in our separate
+branch and then re-create the patch.
+------------------------------------------------------------------
 SLIDE 7:(4 sec)
-Let's see the commands for patching. 
+
+Let's see the commands for patching.
 ---------------------------------------------------------
 CLI 3:(12 sec)
-First, we git add and commit, then we create 
-the patch in our home directory, and lastly we test it locally by creating 
-an new branch. Then we are ready to send it. 
-directory, 
+
+First we do 'git add' to stage the change and then we commit the
+change.  Then we create the patch file in our home directory.  Lastly
+we test it locally by checking out a new branch and applying the patch
+to that branch.  We re-do our 'make' command and check that it
+completes successfully.  Then we are ready to send the patch.
 ---------------------------------------------------------
 SLIDE 8: (10 sec)
-After checking that our patch is correct, we have to send it to
-guix-patches@gnu.org.
+
+After the checking stage we have to send the patch to the mailing list
+guix-patches@gnu.org.  The 'git send-email' command provides a
+convenient interface.  Alternatively, a plain text email message will
+work.
 ---------------------------------------------------------
-SLIDE 9: (5 sec)
-And that's is. For further information please refer to Guix manual.
+
+SLIDE 9: (5sec)
+
+And that's is.  For further information please refer to the Guix
+manual.
 -8<---------------cut here---------------end------------->8---
