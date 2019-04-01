@@ -28,18 +28,18 @@ Let's see all this in action.
 CLI session 1:
 
 As the root user we are fetching our installation script with wget.
-Let’s now fetch the author’s public key.  The output tells us that the
+Let's now fetch the author's public key.  The output tells us that the
 signature is good so we can move on and run the script.  You will be
 shown our logo and the homepage URL and asked to press the Return key
 to go on.  As you can see the script first checks your system details.
 It downloads the latest Guix release, creates the target directories,
-sets up the root user’s Guix profile and creates build groups and user
+sets up the root user's Guix profile and creates build groups and user
 accounts for the Guix daemon.  Then it starts the daemon, makes the
 guix command available to all users on the system and stops.
 
 Here it lets you choose whether to download package binaries (called
-“substitutes”) from the project’s build farm.  We are going to accept
-by typing “yes” so that we don’t have to build all packages from
+'substitutes') from the project's build farm.  We are going to accept
+by typing 'yes' so that we don't have to build all packages from
 source.  Lastly the script shows that everything has been installed
 as intended.
 ----------------------------------------------------------------------!
@@ -55,7 +55,7 @@ The easiest way of doing this is to install a test package named
 hello. Note that we are running the command as an unprivileged user.
 [guix package -i hello]
 
-The output of running the “hello” command is correct.  So we can be
+The output of running the 'hello' command is correct.  So we can be
 confident that the installation process was successful.
 -----------------------------------------------------------------
 SLIDE 6 (7 sec)
