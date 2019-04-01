@@ -41,7 +41,7 @@ It is good practice to run 'guix refresh --list-dependent' for a new
 package to see whether there are any dependent packages that need to
 be rebuilt.
 
-We run 'guix build' with two round to test that the package’s build
+We run 'guix build' with two round to test that the package's build
 process is deterministic.  An error is reported if this is not the
 case.  We can also compare this output with the ootput from our first
 build.
