@@ -4,10 +4,10 @@
 #:print name: python2-service-identity
 #:newline
 #:print name: python-service-identity
-#:sleep 3000
+#:sleep 6000
 #:newline
 #:type 28 guix import cran aspi
-#:sleep 5000
+#:sleep 9000
 #:print Starting download of /tmp/guix-file.6CxpgC
 #:print From http://cran.r-project.org/src/contrib/aspi_0.2.0.tar.gz...
 #:print 
@@ -30,4 +30,4 @@
 #:print     "Tools for the analysis and visualization of bilateral
 #:print 		asymmetry in parasitic infections.")
 #:print   (license gpl3))
-#:sleep 14000
+#:sleep 9000
