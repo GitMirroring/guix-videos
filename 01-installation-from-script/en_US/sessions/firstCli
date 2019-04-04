@@ -8,16 +8,16 @@
 #:sleep 3000
 #:print gpg: key 090B11993D9AEBB5: 124 signatures not checked due to
 #:print missing keys
-#:sleep 1000
+#:sleep 500
 #:print gpg: key 090B11993D9AEBB5: public key "Ludovic Courtès
 #:print <ludo@gnu.org>" imported
-#:sleep 1000
+#:sleep 500
 #:print gpg: no ultimately trusted keys found
-#:sleep 1000
+#:sleep 500
 #:print gpg: Total number processed: 1
-#:sleep 1000
+#:sleep 500
 #:print gpg:               imported: 1
-#:sleep 1000
+#:sleep 500
 #:print gpg:          There is no indication that the signature belongs
 #:print to the owner.
 #:sleep 1000
@@ -52,7 +52,7 @@
 #:print https://www.gnu.org/software/guix/
 #:sleep 1000
 #:print Press return to continue.
-#:sleep 3000
+#:sleep 8000
 #:print Starting installation 
 #:print [ PASS ] verification of required commands completed
 #:print [ INFO ] init system is: systemd
@@ -82,9 +82,9 @@
 #:sleep 11000
 #:print Permit downloading pre-built package binaries from the project's
 #:print build farms? (yes/no)
-#:sleep 8000
+#:sleep 12000
 #:typeRoot 55 yes
-#:sleep 8000
+#:sleep 5000
 #:print [ PASS ] Authorized public key for hydra.gnu.org and ci.guix.info
 #:sleep 1000
 #:print [ INFO ] cleaning up /tmp/guix.fcv

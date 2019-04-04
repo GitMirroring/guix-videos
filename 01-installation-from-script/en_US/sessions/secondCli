@@ -12,8 +12,8 @@
 #:sleep 1000
 #:print export PATH="/root/.guix-profile/bin${PATH:+:}$PATH"
 #:print $ export PATH="/root/.guix-profile/bin${PATH:+:}$PATH"
-#:sleep 5000
+#:sleep 8000
 #:type 28 hello
 #:sleep 1000
 #:print Hello, world!
-#:sleep 8000
+#:sleep 5000
