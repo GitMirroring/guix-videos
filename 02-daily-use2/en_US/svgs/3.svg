@@ -16,7 +16,7 @@
    version="1.1"
    id="svg8"
    inkscape:version="0.92.3 (2405546, 2018-03-11)"
-   sodipodi:docname="6.svg">
+   sodipodi:docname="5.svg">
   <defs
      id="defs2">
     <marker
@@ -129,7 +129,7 @@
     <color-profile
        name="Artifex-PS-CMYK-Profile"
        xlink:href="/usr/share/color/icc/ghostscript/ps_cmyk.icc"
-       id="color-profile25" />
+       id="color-profile26" />
     <clipPath
        id="clipPath4501"
        clipPathUnits="userSpaceOnUse">
@@ -416,7 +416,7 @@
          inkscape:connector-curvature="0"
          id="path1117-6-3-9-4"
          d="M 0,0 5,-5 -12.5,0 5,5 Z"
-         style="fill:#ffbf2d;fill-opacity:1;fill-rule:evenodd;stroke:#ffbf2d;stroke-width:1.00000003pt;stroke-opacity:1"
+         style="fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke:#ffffff;stroke-width:1.00000003pt;stroke-opacity:1"
          transform="matrix(-0.4,0,0,-0.4,-4,0)" />
     </marker>
     <marker
@@ -449,36 +449,6 @@
          style="fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke:#ffffff;stroke-width:1.00000003pt;stroke-opacity:0.94117647"
          transform="matrix(-0.4,0,0,-0.4,-4,0)" />
     </marker>
-    <marker
-       inkscape:stockid="Arrow1Mend"
-       orient="auto"
-       refY="0"
-       refX="0"
-       id="Arrow1Mend-2-2-5-5-7"
-       style="overflow:visible"
-       inkscape:isstock="true">
-      <path
-         inkscape:connector-curvature="0"
-         id="path1117-6-3-9-4-3"
-         d="M 0,0 5,-5 -12.5,0 5,5 Z"
-         style="fill:#ffbf2d;fill-opacity:1;fill-rule:evenodd;stroke:#ffbf2d;stroke-width:1.00000003pt;stroke-opacity:1"
-         transform="matrix(-0.4,0,0,-0.4,-4,0)" />
-    </marker>
-    <marker
-       inkscape:stockid="Arrow1Mend"
-       orient="auto"
-       refY="0"
-       refX="0"
-       id="Arrow1Mend-2-2-5-5-15"
-       style="overflow:visible"
-       inkscape:isstock="true">
-      <path
-         inkscape:connector-curvature="0"
-         id="path1117-6-3-9-4-5"
-         d="M 0,0 5,-5 -12.5,0 5,5 Z"
-         style="fill:#ffbf2d;fill-opacity:1;fill-rule:evenodd;stroke:#ffbf2d;stroke-width:1.00000003pt;stroke-opacity:1"
-         transform="matrix(-0.4,0,0,-0.4,-4,0)" />
-    </marker>
   </defs>
   <sodipodi:namedview
      id="base"
@@ -487,9 +457,9 @@
      borderopacity="1"
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
-     inkscape:zoom="0.39"
-     inkscape:cx="882.61982"
-     inkscape:cy="443.1586"
+     inkscape:zoom="0.38"
+     inkscape:cx="1066.1329"
+     inkscape:cy="668.88158"
      inkscape:document-units="px"
      inkscape:current-layer="layer1"
      showgrid="false"
@@ -537,11 +507,13 @@
      inkscape:groupmode="layer"
      id="layer1"
      transform="translate(0,-11.249975)">
-    <path
+    <rect
        style="color:#000000;clip-rule:nonzero;display:inline;overflow:visible;visibility:visible;opacity:1;isolation:auto;mix-blend-mode:normal;color-interpolation:sRGB;color-interpolation-filters:linearRGB;solid-color:#000000;solid-opacity:1;vector-effect:none;fill:#232323;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.3055087;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;color-rendering:auto;image-rendering:auto;shape-rendering:auto;text-rendering:auto;enable-background:accumulate"
-       d="M -0.98770637,8.1373643 V 300.85903 H 511.96446 V 8.1373643 Z"
        id="rect2926"
-       inkscape:connector-curvature="0" />
+       width="512.95203"
+       height="292.72192"
+       x="0.70840377"
+       y="11.618724" />
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:25.40000153px;line-height:6.61458349px;font-family:'Century Schoolbook L';-inkscape-font-specification:'Century Schoolbook L';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458335px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;"
@@ -574,14 +546,14 @@
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;font-size:35.27777863px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;opacity:0.95999995;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458335"
-       x="174.15041"
+       x="83.984703"
        y="54.319248"
        id="text979"><tspan
          sodipodi:role="line"
          id="tspan977"
-         x="174.15041"
+         x="83.984703"
          y="54.319248"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:42.33333206px;font-family:'League Gothic';-inkscape-font-specification:'League Gothic';fill:#232323;fill-opacity:1;stroke-width:0.26458335">Making space </tspan></text>
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:42.33333206px;font-family:'League Gothic';-inkscape-font-specification:'League Gothic';fill:#232323;fill-opacity:1;stroke-width:0.26458335">Upgrading packages and Guix</tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;font-size:35.27777863px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458335"
@@ -603,17 +575,40 @@
          id="tspan987"
          x="15.574766"
          y="107.87675"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:28.22222328px;font-family:'League Gothic';-inkscape-font-specification:'League Gothic'"> guix package --delete-generations [regex]</tspan></text>
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:28.22222328px;font-family:'League Gothic';-inkscape-font-specification:'League Gothic'"> guix package --upgrade [regex]</tspan></text>
     <path
-       style="fill:#ffbf2d;fill-opacity:1;stroke:#ffbf2d;stroke-width:1.69989097;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-       d="m 26.778518,125.82288 c 0,20.2944 0,19.87159 0,19.87159"
+       style="fill:#ffffff;fill-opacity:1;stroke:#ffffff;stroke-width:2.16901445;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 38.239668,117.57206 c 0,25.11199 0,24.58881 0,24.58881"
        id="path3882"
        inkscape:connector-curvature="0" />
     <path
-       style="fill:#ffbf2d;fill-opacity:1;stroke:#ffbf2d;stroke-width:2.14602971;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Arrow1Mend-2-2-5-5)"
-       d="m 26.778518,146.2236 c 30.454254,0.0725 30.454254,0.0725 30.454254,0.0725"
+       style="fill:#ffffff;fill-opacity:1;stroke:#ffffff;stroke-width:2.73827553;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Arrow1Mend-2-2-5-5)"
+       d="m 37.710501,142.73264 c 40.0706,0.0897 40.0706,0.0897 40.0706,0.0897"
        id="path1024-7-2-7"
        inkscape:connector-curvature="0" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:21.16666603px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#ffbf2d;fill-opacity:1;stroke:none;stroke-width:0.26458335"
+       x="190.65291"
+       y="139.91333"
+       id="text980"><tspan
+         sodipodi:role="line"
+         id="tspan978"
+         x="193.17299"
+         y="139.91333"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:19.40277863px;font-family:'Droid Serif';-inkscape-font-specification:'Droid Serif';text-align:center;text-anchor:middle;fill:#ffffff;fill-opacity:1;stroke-width:0.26458335">package/s available </tspan><tspan
+         sodipodi:role="line"
+         x="193.17299"
+         y="166.37166"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:19.40277863px;font-family:'Droid Serif';-inkscape-font-specification:'Droid Serif';text-align:center;text-anchor:middle;fill:#ffbf2d;fill-opacity:1;stroke-width:0.26458335"
+         id="tspan982"><tspan
+   style="font-size:19.40277863px;text-align:center;text-anchor:middle;fill:#ffffff"
+   id="tspan988">in</tspan> latest Guix version </tspan><tspan
+         sodipodi:role="line"
+         x="190.65291"
+         y="192.83"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:19.40277863px;font-family:'Droid Serif';-inkscape-font-specification:'Droid Serif';text-align:center;text-anchor:middle;fill:#ffbf2d;fill-opacity:1;stroke-width:0.26458335"
+         id="tspan984">installed</tspan></text>
     <flowRoot
        xml:space="preserve"
        id="flowRoot1738"
@@ -624,162 +619,43 @@
            height="348.57141"
            x="1268.5714"
            y="391.42859" /></flowRegion><flowPara
-         id="flowPara1744" /></flowRoot>    <text
-       xml:space="preserve"
-       style="font-style:normal;font-weight:normal;font-size:35.27777863px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458335"
-       x="77.10714"
-       y="132.20236"
-       id="text1113"><tspan
-         sodipodi:role="line"
-         x="77.10714"
-         y="163.76857"
-         style="stroke-width:0.26458335"
-         id="tspan1115" /></text>
-    <text
-       xml:space="preserve"
-       style="font-style:normal;font-weight:normal;font-size:35.27777863px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458335"
-       x="74.461296"
-       y="142.02974"
-       id="text1121"><tspan
-         sodipodi:role="line"
-         x="74.461296"
-         y="142.02974"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15.87500012px;font-family:'Droid Serif';-inkscape-font-specification:'Droid Serif';fill:#ffffff;stroke-width:0.26458335"
-         id="tspan1123">deletes all previous generations </tspan></text>
-    <text
-       xml:space="preserve"
-       style="font-style:normal;font-weight:normal;font-size:35.27777863px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458335"
-       x="72.798203"
-       y="164.70831"
-       id="text1127"><tspan
-         sodipodi:role="line"
-         id="tspan1125"
-         x="72.798203"
-         y="164.70831"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:15.87500012px;font-family:'Droid Serif';-inkscape-font-specification:'Droid Serif';stroke-width:0.26458335;fill:#ffffff">deletes generations matching regex</tspan></text>
-    <flowRoot
-       xml:space="preserve"
-       id="flowRoot1199"
-       style="font-style:normal;font-weight:normal;font-size:133.33332825px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none"
-       transform="matrix(0.26458334,0,0,0.26458334,0,11.249975)"><flowRegion
-         id="flowRegion1201"><rect
-           id="rect1203"
-           width="22.857141"
-           height="211.42856"
-           x="1451.4286"
-           y="405.71429" /></flowRegion><flowPara
-         id="flowPara1205">}}]]</flowPara></flowRoot>    <text
-       xml:space="preserve"
-       style="font-style:normal;font-weight:normal;font-size:68.35597992px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.51266986"
-       x="377.78003"
-       y="153.37141"
-       id="text1209"
-       transform="scale(0.92162271,1.0850427)"><tspan
-         sodipodi:role="line"
-         id="tspan1207"
-         x="377.78003"
-         y="153.37141"
-         style="font-size:56.57137299px;fill:#ffffff;stroke-width:0.51266986">}</tspan></text>
-    <text
-       xml:space="preserve"
-       style="font-style:normal;font-weight:normal;font-size:21.16666794px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#ffbf2d;fill-opacity:1;stroke:none;stroke-width:0.26458335;"
-       x="417.42252"
-       y="138.63577"
-       id="text1229"><tspan
-         sodipodi:role="line"
-         x="417.42252"
-         y="138.63577"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.11111164px;font-family:'Droid Serif';-inkscape-font-specification:'Droid Serif';text-align:center;text-anchor:middle;fill:#ffbf2d;fill-opacity:1;stroke-width:0.26458335;"
-         id="tspan1231"><tspan
-   id="tspan1423"
-   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.11111164px;font-family:'Droid Serif';-inkscape-font-specification:'Droid Serif';text-align:center;text-anchor:middle;fill:#ffbf2d;fill-opacity:1;stroke-width:0.26458335;"><tspan
-   style="fill:#ffffff"
-   id="tspan1427">except</tspan> c</tspan>urrent</tspan></text>
-    <text
-       xml:space="preserve"
-       style="font-style:normal;font-weight:normal;font-size:21.16666603px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#ffbf2d;fill-opacity:1;stroke:none;stroke-width:0.26458335"
-       x="410.63358"
-       y="170.41548"
-       id="text1229-2"><tspan
-         sodipodi:role="line"
-         x="410.63358"
-         y="170.41548"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.11111164px;font-family:'Droid Serif';-inkscape-font-specification:'Droid Serif';text-align:center;text-anchor:middle;fill:#ffbf2d;fill-opacity:1;stroke-width:0.26458335"
-         id="tspan1231-9"><tspan
-   id="tspan1425"
-   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.11111164px;font-family:'Droid Serif';-inkscape-font-specification:'Droid Serif';text-align:center;text-anchor:middle;fill:#ffffff;fill-opacity:1;stroke-width:0.26458335">no </tspan>rollback</tspan></text>
-    <path
-       style="fill:#ffbf2d;fill-opacity:1;stroke:#ffbf2d;stroke-width:1.98975241;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Arrow1Mend-2-2-5-5-7)"
-       d="m 210.91581,172.12833 c -0.29159,23.62356 -0.29159,23.62356 -0.29159,23.62356"
-       id="path1024-7-2-7-6"
+         id="flowPara1744" /></flowRoot>    <path
+       style="fill:#ffffff;fill-opacity:1;stroke:#ffffff;stroke-width:2.73827553;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Arrow1Mend-2-2-5-5-1)"
+       d="m 307.61929,141.67992 c 40.0706,0.0897 40.0706,0.0897 40.0706,0.0897"
+       id="path1024-7-2-7-4"
        inkscape:connector-curvature="0" />
     <text
        xml:space="preserve"
-       style="font-style:normal;font-weight:normal;font-size:21.16666794px;line-height:1.25;font-family:sans-serif;text-align:center;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458335"
-       x="241.1488"
-       y="191.16666"
-       id="text4462"><tspan
+       style="font-style:normal;font-weight:normal;font-size:15.89876461px;line-height:19.87345695px;font-family:Sans;letter-spacing:0px;word-spacing:0px;opacity:0.98000004;fill:#ffbf2d;fill-opacity:1;stroke:none;stroke-width:0.79493821px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       x="367.47391"
+       y="148.27483"
+       id="text7537-8-1-9-1"><tspan
          sodipodi:role="line"
-         id="tspan4460"
-         x="241.1488"
-         y="191.16666"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.11111122px;font-family:'Droid Serif';-inkscape-font-specification:'Droid Serif';fill:#ffffff;stroke-width:0.26458335">then</tspan></text>
-    <g
-       id="g4490"
-       transform="matrix(0.95926247,0,0,0.7308392,-26.023116,52.514253)">
-      <rect
-         y="210.51831"
-         x="199.68034"
-         height="66.978638"
-         width="106.17871"
-         id="rect4458"
-         style="opacity:0.98000004;fill:none;fill-opacity:1;stroke:#ffbf2d;stroke-width:3.03105664;stroke-linecap:butt;stroke-linejoin:bevel;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-      <text
-         id="text4466"
-         y="235.44395"
-         x="252.42514"
-         style="font-style:normal;font-weight:normal;font-size:28.22222328px;line-height:1.25;font-family:sans-serif;text-align:center;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458335"
-         xml:space="preserve"><tspan
-           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:24.69444466px;font-family:'League Gothic';-inkscape-font-specification:'League Gothic';fill:#ffffff;stroke-width:0.26458335"
-           y="235.44395"
-           x="254.33028"
-           id="tspan4464"
-           sodipodi:role="line">Garbage </tspan><tspan
-           id="tspan4468"
-           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:24.69444466px;font-family:'League Gothic';-inkscape-font-specification:'League Gothic';fill:#ffffff;stroke-width:0.26458335"
-           y="270.72174"
-           x="252.42514"
-           sodipodi:role="line">collector</tspan></text>
-    </g>
+         id="tspan987-2"
+         x="367.47391"
+         y="148.27483"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:28.22222328px;font-family:'League Gothic';-inkscape-font-specification:'League Gothic';fill:#ffbf2d;fill-opacity:1;stroke-width:0.79493821px"> guix  pull</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:15.89876461px;line-height:19.87345695px;font-family:Sans;letter-spacing:0px;word-spacing:0px;opacity:0.98000004;fill:#ffbf2d;fill-opacity:1;stroke:none;stroke-width:0.79493821px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       x="404.82159"
+       y="214.04305"
+       id="text7537-8-1-9-1-9"><tspan
+         sodipodi:role="line"
+         id="tspan987-2-3"
+         x="406.9989"
+         y="214.04305"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:28.22222328px;font-family:'League Gothic';-inkscape-font-specification:'League Gothic';text-align:center;text-anchor:middle;fill:#ffbf2d;fill-opacity:1;stroke-width:0.79493821px"> guix  pull &amp;&amp; </tspan><tspan
+         sodipodi:role="line"
+         x="404.82159"
+         y="236.2594"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:28.22222328px;font-family:'League Gothic';-inkscape-font-specification:'League Gothic';text-align:center;text-anchor:middle;fill:#ffffff;fill-opacity:1;stroke-width:0.79493821px"
+         id="tspan3170">guix package --upgrade</tspan></text>
     <path
-       style="fill:#ffbf2d;fill-opacity:1;stroke:#ffbf2d;stroke-width:2.33389544;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Arrow1Mend-2-2-5-5-15)"
-       d="m 280.30873,232.14804 c 42.05319,0.0621 42.05319,0.0621 42.05319,0.0621"
-       id="path1024-7-2-7-4"
-       inkscape:connector-curvature="0"
-       inkscape:transform-center-x="-5.2012205"
-       inkscape:transform-center-y="-48.990361" />
-    <text
-       xml:space="preserve"
-       style="font-style:normal;font-weight:normal;font-size:15.89876461px;line-height:19.87345695px;font-family:Sans;letter-spacing:0px;word-spacing:0px;opacity:0.98000004;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.79493821px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       x="338.2641"
-       y="238.16707"
-       id="text7537-8-1-9-7"><tspan
-         sodipodi:role="line"
-         id="tspan987-6"
-         x="338.2641"
-         y="238.16707"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:28.22222328px;font-family:'League Gothic';-inkscape-font-specification:'League Gothic';stroke-width:0.79493821px">guix gc</tspan></text>
-    <text
-       xml:space="preserve"
-       style="font-style:normal;font-weight:normal;font-size:21.16666794px;line-height:1.25;font-family:sans-serif;text-align:center;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458335"
-       x="430.30392"
-       y="220.5609"
-       id="text4953"><tspan
-         sodipodi:role="line"
-         id="tspan4951"
-         x="430.30392"
-         y="239.50063"
-         style="stroke-width:0.26458335" /></text>
+       style="fill:#ffffff;fill-opacity:1;stroke:#ffffff;stroke-width:2.59700727;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:0.94117647;marker-end:url(#Arrow1Mend-2-2-5-5-1-7)"
+       d="m 405.52557,156.18275 c -1.32942,30.52236 -1.32942,30.52236 -1.32942,30.52236"
+       id="path1024-7-2-7-4-4"
+       inkscape:connector-curvature="0" />
   </g>
   <style
      id="style10850"
