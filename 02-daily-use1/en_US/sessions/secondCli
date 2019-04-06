@@ -7,12 +7,12 @@
 #:print zil9d5nsw91aa-recutils-1.7
 #:sleep 500
 #:type 30 guix package --install emacs
-#:sleep 1000
+#:sleep 2000
 #:print substitute: updating substitutes from 'https://ci.guix.info'
 #:print ... 100.0%
 #:sleep 500
 #:print ^C
-#:sleep 1000
+#:sleep 3000
 #:type 30 guix package --list-installed
 #:sleep 500
 #:print glibc-locales	2.28	out	/gnu/store/acl2wxzzkkcjv74rl

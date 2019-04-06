@@ -1,10 +1,10 @@
 #:sleep 3000
-#:type 20 guix package --install hello
+#:type 24 guix package --install hello
 #:sleep 1000
 #:print substitute: updating substitutes from 'https://ci.guix.info'...
 #:print 100.0%
 #:print The following package will be installed:
-#:sleep 1000
+#:sleep 500
 #:print hello	2.10	/gnu/store/md2plii4g5sk66wg9cgwc964l3xwhrm9
 #:print -hello-2.10
 #:typeNoPrompt 55 ...........
@@ -32,7 +32,7 @@
 #:typeNoPrompt 55 ...........
 #:print 3 packages in profile
 #:print $ export PATH="/home/user/.guix-profile/bin${PATH:+:}$PATH"
-#:sleep 2000
+#:sleep 5000
 #:type 40 guix package --remove hello
 #:sleep 500
 #:print The following package will be removed:
