@@ -115,7 +115,7 @@ string."
 
 (define (main args)
   (define %frame 0)
-  (define %interval 50000)
+  (define %interval 40000)
   (match args
     ((_ session-file output-path)
      (unless (file-exists? output-path) (mkdir output-path))
