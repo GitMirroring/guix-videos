@@ -92,10 +92,12 @@ videoCli: $(VIDEO)/$(LOCALE_LANG)/videos/$(NUMBER).cliyes.$(SESSION).webm
 $(VIDEO)/$(LOCALE_LANG)/videos/$(NUMBER).cliyes.$(SESSION).webm: $(patsubst %.txt,%.png,$(wildcard $(VIDEO)/$(LOCALE_LANG)/out/$(SESSION)-*.txt))
 ifeq ($(SOUNDNAME),)
 	ffmpeg -framerate 25 -pattern_type glob -i '$(VIDEO)/$(LOCALE_LANG)/out/$(SESSION)-*.png' \
+		-vf "scale='min(1920,iw)':min'(1080,ih)':force_original_aspect_ratio=decrease,pad=1920:1080:(ow-iw)/2:(oh-ih)/2" \
 		-c:v libvpx-vp9 -crf 31 -b:v 0 -pix_fmt gbrp -threads 4 $@; 
 else
 	ffmpeg -y -framerate 25 -pattern_type glob -i '$(VIDEO)/$(LOCALE_LANG)/out/$(SESSION)-*.png' \
 		-i $(VIDEO)/$(LOCALE_LANG)/audios/$(SOUNDNAME).mp3 \
+		-vf "scale='min(1920,iw)':min'(1080,ih)':force_original_aspect_ratio=decrease,pad=1920:1080:(ow-iw)/2:(oh-ih)/2" \
 		-c:a libopus -b:a 192k \
 		-c:v libvpx-vp9 -crf 31 -b:v 0 -pix_fmt gbrp -threads 4 $@; \
 	rm $(VIDEO)/$(LOCALE_LANG)/out/$(SESSION)-*.png; \
