@@ -39,7 +39,7 @@
 #:typeNoPrompt 55 ...............
 #:sleep 1500
 #:type 28 ./bootstrap
-#:sleep 4000
+#:sleep 1000
 #:print + exec autoreconf -v#:print fi
 #:print autoreconf: Entering directory `.'
 #:print autoreconf: running: autopoint --force
@@ -54,7 +54,7 @@
 #:typeNoPrompt 55 ...............
 #:print parallel-tests: installing 'build-aux/test-driver'
 #:print autoreconf: Leaving directory `.'
-#:sleep 4000
+#:sleep 2000
 #:type 28 ./configure --localstatedir=/var
 #:typeNoPrompt 55 ...............
 #:sleep 4000
