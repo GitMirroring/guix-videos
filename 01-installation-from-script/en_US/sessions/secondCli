@@ -16,4 +16,4 @@
 #:type 28 hello
 #:sleep 1000
 #:print Hello, world!
-#:sleep 5000
+#:sleep 8000
