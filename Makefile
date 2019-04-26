@@ -67,7 +67,8 @@ $(NUMBER).clino.$(VIDEO).webm: \
 		-i $(VIDEO)/$(LOCALE_LANG)/audios/all.mp3 \
 		-c:a libopus -b:a 192k \
 		-c:v libvpx-vp9 -crf 31 -b:v 0 -pix_fmt yuv420p \
-		-threads 4 -shortest -vf fps=25 $(VIDEO)/$(LOCALE_LANG)/videos/$@;
+		-af apad -shortest \
+		-vf fps=25 -threads 4 $(VIDEO)/$(LOCALE_LANG)/videos/$@;
 		make clean_noCli
 
 ############################ CREATE CLI VIDEO ########################################################
@@ -98,6 +99,7 @@ else
 	ffmpeg -y -framerate 25 -pattern_type glob -i '$(VIDEO)/$(LOCALE_LANG)/out/$(SESSION)-*.png' \
 		-i $(VIDEO)/$(LOCALE_LANG)/audios/$(SOUNDNAME).mp3 \
 		-vf "scale='min(1920,iw)':min'(1080,ih)':force_original_aspect_ratio=decrease,pad=1920:1080:(ow-iw)/2:(oh-ih)/2" \
+		-af apad -shortest \
 		-c:a libopus -b:a 192k \
 		-c:v libvpx-vp9 -crf 31 -b:v 0 -pix_fmt yuv420p -threads 4 $@; \
 	rm $(VIDEO)/$(LOCALE_LANG)/out/$(SESSION)-*.png; \
@@ -113,9 +115,17 @@ finalVideo: $(VIDEO)/$(LOCALE_LANG)/videos/$(VIDEO).webm
 $(VIDEO)/$(LOCALE_LANG)/videos/videos.txt: $(VIDEO)/$(LOCALE_LANG)/videos/*.webm
 	$(foreach O,$(sort $^),$(file >>$@,file $(notdir $O)))
 
-$(VIDEO)/$(LOCALE_LANG)/videos/$(VIDEO).webm: $(VIDEO)/$(LOCALE_LANG)/videos/videos.txt
-	ffmpeg -y -f concat -i $< -c copy $@; \
-	rm $(VIDEO)/$(LOCALE_LANG)/videos/videos.txt
+$(VIDEO)/$(LOCALE_LANG)/videos/video_streams.webm: $(VIDEO)/$(LOCALE_LANG)/videos/videos.txt
+	ffmpeg -y -f concat -i $< -c:v copy -an $@
+
+$(VIDEO)/$(LOCALE_LANG)/videos/audio_streams.opus: $(VIDEO)/$(LOCALE_LANG)/videos/videos.txt
+	ffmpeg -y -f concat -i $< -c:a copy -vn $@
+
+$(VIDEO)/$(LOCALE_LANG)/videos/$(VIDEO).webm: $(VIDEO)/$(LOCALE_LANG)/videos/video_streams.webm $(VIDEO)/$(LOCALE_LANG)/videos/audio_streams.opus
+	ffmpeg -i $< -i $(word 2,$^) -c copy -map 0:v:0 -map 1:a:0 $@; \
+	rm $(VIDEO)/$(LOCALE_LANG)/videos/videos.txt; \
+	rm $(word 2,$^); \
+	rm $<
 
 finalVideoNoSound: $(VIDEO)/$(LOCALE_LANG)/videos/$(VIDEO).noSound.webm
 
