@@ -15,10 +15,10 @@
 ;; return key.  Since we rely on SIGALRM we can't just sleep the whole
 ;; time, so chunk it up.
 (define* (hesitate #:optional (ms 500))
-  (let lp ((i (* 100 ms)))
+  (let lp ((i (* 1000 ms)))
     (and (positive? i)
-         (usleep 10)
-         (lp (- i 10)))))
+         (usleep 2000)
+         (lp (- i 2000)))))
 
 (define (read-lines-from-file file)
   "Open FILE and return a list of strings corresponding to all read
