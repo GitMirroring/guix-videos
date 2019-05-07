@@ -1,8 +1,8 @@
-#:sleep 2000
+#:sleep 1000
 #:typeRoot 26 wget 
 #:typeNoPrompt 40 https://git.savannah.gnu.org/cgit/guix.git/plain/etc
 #:typeNoPrompt 40 /guix-install.sh
-#:sleep 2000
+#:sleep 4000
 #:typeRoot 26 gpg --keyserver pool.sks-keyservers.net --recv-keys 
 #:print 3CE464558A4FDC69DB40CFB090B11993D9AEBB5
 #:sleep 3000
@@ -24,7 +24,7 @@
 #:print Primary key fingerprint: 3CE4 6455 8A84 FDC6 9DB4  0CFB 090B 1199 
 #:print 3D9A EBB
 #:newline
-#:sleep 4000
+#:sleep 5000
 #:typeRoot 26 bash guix-install.sh
 #:print  ***                                     ***
 #:print    *************               *************
@@ -50,9 +50,9 @@
 #:newline
 #:sleep 1000
 #:print https://www.gnu.org/software/guix/
-#:sleep 1000
+#:sleep 2000
 #:print Press return to continue.
-#:sleep 8000
+#:sleep 3000
 #:print Starting installation 
 #:print [ PASS ] verification of required commands completed
 #:print [ INFO ] init system is: systemd
@@ -79,16 +79,16 @@
 #:print [ PASS ] enabled Guix daemon via systemd
 #:sleep 1000
 #:print [ INFO ] making the guix command available to other users
-#:sleep 11000
+#:sleep 10000
 #:print Permit downloading pre-built package binaries from the project's
 #:print build farms? (yes/no)
-#:sleep 12000
+#:sleep 10000
 #:typeRoot 55 yes
 #:sleep 5000
 #:print [ PASS ] Authorized public key for hydra.gnu.org and ci.guix.info
-#:sleep 1000
+#:sleep 2000
 #:print [ INFO ] cleaning up /tmp/guix.fcv
 #:sleep 2000
 #:print [ PASS ] Guix has successfully  been installed!
 #:print [ INFO ] Run 'info guix' to read the manual.
-#:sleep 7000
+#:sleep 2000
