@@ -71,4 +71,4 @@
 #:print  --substitute-urls=URLS
 #:print  fetch substitute from URLS if they are authorized
 #:typeNoPrompt 55 ...............
-#:sleep 6000
+#:sleep 20000
