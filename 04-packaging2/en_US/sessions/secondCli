@@ -23,4 +23,4 @@
 #:print successfully built 
 #:print /gnu/store/bq6hl842zzw0jn93ahdq3nkpdf3gn6nv-r-aspi-0.2.0.drv
 #:print /gnu/store/9ikcxi7r7ga584mwcqyzcgdkgm3zq8vx-r-aspi-0.2.0
-#:sleep 5000
+#:sleep 16000

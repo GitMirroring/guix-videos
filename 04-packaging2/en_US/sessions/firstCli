@@ -30,4 +30,4 @@
 #:print     "Tools for the analysis and visualization of bilateral
 #:print 		asymmetry in parasitic infections.")
 #:print   (license gpl3))
-#:sleep 9000
+#:sleep 8000
