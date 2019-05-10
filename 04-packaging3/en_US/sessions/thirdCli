@@ -10,3 +10,4 @@
 #:sleep 1000
 #:type 30 git checkout branch-to-apply
 #:type 30 git am $HOME/0001-gnu-Add-r-aspi.patch
+#:sleep 16000

@@ -35,4 +35,4 @@
 #:print Indenting region...done
 #:sleep 500
 #:print Done!
-#:sleep 4000
+#:sleep 3000
