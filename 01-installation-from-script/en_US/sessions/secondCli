@@ -1,3 +1,4 @@
+#:sleep 5000
 #:type 28 guix package -i hello
 #:sleep 4000
 #:print The following package will be installed:
@@ -11,9 +12,10 @@
 #:print The following environment variable definitions may be needed:
 #:sleep 1000
 #:print export PATH="/root/.guix-profile/bin${PATH:+:}$PATH"
+#:sleep 500
 #:print $ export PATH="/root/.guix-profile/bin${PATH:+:}$PATH"
-#:sleep 8000
+#:sleep 4500
 #:type 28 hello
 #:sleep 1000
 #:print Hello, world!
-#:sleep 9000
+#:sleep 7000

@@ -1,21 +1,17 @@
 #:sleep 1000
-#:typeRoot 26 wget 
-#:typeNoPrompt 40 https://git.savannah.gnu.org/cgit/guix.git/plain/etc
-#:typeNoPrompt 40 /guix-install.sh
-#:sleep 4000
-#:typeRoot 26 gpg --keyserver pool.sks-keyservers.net --recv-keys 
+#:typeRoot 26 wget
+#:typeNoPrompt 26  https://git.savannah.gnu.org/cgit/guix.git/plain/etc
+#:typeNoPrompt 26 /guix-install.sh
+#:sleep 6000
+#:typeRoot 24 gpg --keyserver pool.sks-keyservers.net --recv-keys
 #:print 3CE464558A4FDC69DB40CFB090B11993D9AEBB5
-#:sleep 3000
+#:sleep 2000
 #:print gpg: key 090B11993D9AEBB5: 124 signatures not checked due to
 #:print missing keys
-#:sleep 500
 #:print gpg: key 090B11993D9AEBB5: public key "Ludovic Courtès
 #:print <ludo@gnu.org>" imported
-#:sleep 500
 #:print gpg: no ultimately trusted keys found
-#:sleep 500
 #:print gpg: Total number processed: 1
-#:sleep 500
 #:print gpg:               imported: 1
 #:sleep 500
 #:print gpg:          There is no indication that the signature belongs
@@ -24,8 +20,9 @@
 #:print Primary key fingerprint: 3CE4 6455 8A84 FDC6 9DB4  0CFB 090B 1199 
 #:print 3D9A EBB
 #:newline
-#:sleep 5000
+#:sleep 5500
 #:typeRoot 26 bash guix-install.sh
+#:sleep 1000
 #:print  ***                                     ***
 #:print    *************               *************
 #:print      **************           *************
@@ -52,25 +49,25 @@
 #:print https://www.gnu.org/software/guix/
 #:sleep 2000
 #:print Press return to continue.
-#:sleep 3000
+#:sleep 5000
 #:print Starting installation 
 #:print [ PASS ] verification of required commands completed
 #:print [ INFO ] init system is: systemd
-#:sleep 2000
+#:sleep 1000
 #:print [ INFO ] system is x86_64-linux
-#:print [ PASS ] Release for your system: guix-binary-0.16.0.x86_64-linux
-#:sleep 2000
+#:print [ PASS ] Release for your system: guix-binary-1.0.1.x86_64-linux
+#:sleep 1000
 #:print [ INFO ] Downloading Guix release archive
-#:sleep 2000
+#:sleep 1000
 #:print [ PASS ] download completed.
 #:print [ PASS ] Signature is valid.
 #:print [ PASS ] unpacked archive
-#:sleep 2000
+#:sleep 3500
 #:print [ INFO ] Installing /var/guix and /gnu...
 #:sleep 1000
-#:print [ INFO ] Linking the root user's profil
+#:print [ INFO ] Linking the root user's profile
 #:print [ PASS ] activated root profile at /root/.config/guix/current
-#:sleep 1000
+#:sleep 1500
 #:print [ PASS ] group <guixbuild> created
 #:sleep 1000
 #:print [ PASS ] user added <guixbuilder01 to 10>
@@ -84,11 +81,11 @@
 #:print build farms? (yes/no)
 #:sleep 10000
 #:typeRoot 55 yes
-#:sleep 5000
-#:print [ PASS ] Authorized public key for hydra.gnu.org and ci.guix.info
+#:sleep 4000
+#:print [ PASS ] Authorized public key for ci.guix.info
 #:sleep 2000
 #:print [ INFO ] cleaning up /tmp/guix.fcv
-#:sleep 2000
+#:sleep 1000
 #:print [ PASS ] Guix has successfully  been installed!
 #:print [ INFO ] Run 'info guix' to read the manual.
-#:sleep 2000
+#:sleep 3000
