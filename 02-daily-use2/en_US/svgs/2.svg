@@ -15,8 +15,8 @@
    viewBox="0 0 507.99999 285.75001"
    version="1.1"
    id="svg8"
-   inkscape:version="0.92.3 (2405546, 2018-03-11)"
-   sodipodi:docname="4.svg">
+   inkscape:version="0.92.4 (5da689c313, 2019-01-14)"
+   sodipodi:docname="2.svg">
   <defs
      id="defs2">
     <marker
@@ -129,7 +129,7 @@
     <color-profile
        name="Artifex-PS-CMYK-Profile"
        xlink:href="/usr/share/color/icc/ghostscript/ps_cmyk.icc"
-       id="color-profile26" />
+       id="color-profile25" />
     <clipPath
        id="clipPath4501"
        clipPathUnits="userSpaceOnUse">
@@ -383,7 +383,7 @@
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
      inkscape:zoom="0.35000001"
-     inkscape:cx="518.56274"
+     inkscape:cx="914.15487"
      inkscape:cy="421.27905"
      inkscape:document-units="px"
      inkscape:current-layer="layer1"
@@ -392,9 +392,9 @@
      borderlayer="true"
      inkscape:showpageshadow="false"
      inkscape:pagecheckerboard="true"
-     inkscape:window-width="1265"
+     inkscape:window-width="1269"
      inkscape:window-height="614"
-     inkscape:window-x="47"
+     inkscape:window-x="43"
      inkscape:window-y="27"
      inkscape:window-maximized="1"
      showguides="false" />
@@ -498,9 +498,9 @@
        id="text961"><tspan
          sodipodi:role="line"
          id="tspan959"
-         x="250.29378"
+         x="250.00279"
          y="200.76315"
-         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:17.63888931px;font-family:'Droid Serif';-inkscape-font-specification:'Droid Serif Italic';fill:#ffffff;stroke-width:0.26458335">https://audio.video.gnu.org/guix/everyday-use-part1.webm</tspan></text>
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:16.93333279px;font-family:'Droid Serif';-inkscape-font-specification:'Droid Serif Italic';fill:#ffffff;stroke-width:0.26458335">https://audio.video.gnu.org/guix/everyday-use-part-one.webm</tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;font-size:21.16666794px;line-height:1.25;font-family:sans-serif;text-align:center;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458335"
@@ -523,7 +523,7 @@
          id="tspan959-6"
          x="200.17413"
          y="139.1779"
-         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:17.63888741px;font-family:'Droid Serif';-inkscape-font-specification:'Droid Serif Italic';fill:#ffffff;stroke-width:0.26458335"></tspan></text>
+         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:17.63888741px;font-family:'Droid Serif';-inkscape-font-specification:'Droid Serif Italic';fill:#ffffff;stroke-width:0.26458335" /></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;font-size:21.16666794px;line-height:1.25;font-family:sans-serif;text-align:center;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#ffbf2d;fill-opacity:1;stroke:none;stroke-width:0.26458335"
@@ -534,7 +534,7 @@
          id="tspan969"
          x="100.82997"
          y="110.8622"
-         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'Droid Serif';-inkscape-font-specification:'Droid Serif Bold';fill:#ffbf2d;fill-opacity:1;stroke-width:0.26458335"></tspan></text>
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'Droid Serif';-inkscape-font-specification:'Droid Serif Bold';fill:#ffbf2d;fill-opacity:1;stroke-width:0.26458335" /></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;font-size:21.16666603px;line-height:1.25;font-family:sans-serif;text-align:center;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#ffbf2d;fill-opacity:1;stroke:none;stroke-width:0.26458335"
@@ -545,7 +545,7 @@
          id="tspan969-1"
          x="176.39482"
          y="182.19035"
-         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'Droid Serif';-inkscape-font-specification:'Droid Serif Bold';fill:#ffbf2d;fill-opacity:1;stroke-width:0.26458335"></tspan></text>
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'Droid Serif';-inkscape-font-specification:'Droid Serif Bold';fill:#ffbf2d;fill-opacity:1;stroke-width:0.26458335" /></text>
   </g>
   <style
      id="style10850"
