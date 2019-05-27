@@ -1,4 +1,4 @@
-#:sleep 2000
+#:sleep 3000
 #:type 45 guix package --list-generations
 #:sleep 500
 #:print Generation 1	feb 13 2019 19:32:56
@@ -16,7 +16,7 @@
 #:print Generation 5	feb 14 2019 13:20:08
 #:print + emacs	26.1	out	/gnu/store/gppr8msvzgxr87psbj3w6hc07lnnzpx
 #:print x-emacs-26.1
-#:sleep 1000
+#:sleep 4000
 #:type 45 guix package --delete-generations=1,3
 #:print deleting /var/guix/profiles/per-user/user/guix-profile-1-link
 #:print deleting /var/guix/profiles/per-user/user/guix-profile-3-link
@@ -46,23 +46,23 @@
 #:print f9p8pwddlmk-glibc-locales-2.28
 #:print recutils	1.7	out	/gnu/store/khl5kv3ldb3nh7nwz81z
 #:print il9d5nsw91aa-recutils-1.7
-#:sleep 7000
+#:sleep 6000
 #:type 35 guix gc
 #:sleep 500
 #:print finding garbage collector roots...
-#:sleep 500
+#:sleep 200
 #:print deleting garbage...
-#:sleep 500
+#:sleep 200
 #:print deleting `/gnu/store/aysk8prdk2fsqaqrx555l31618daf102-profile.drv'
-#:sleep 500
+#:sleep 200
 #:print deleting `/gnu/store/0j3mgnws76vhmfky9r4jdmbyp8hzmnk1-manual
 #:print -database.drv'
 #:typeNoPrompt 55 ...............
 #:print deleting `/gnu/store/trash'
-#:sleep 500
+#:sleep 200
 #:print deleting unused links...
-#:sleep 500
+#:sleep 200
 #:print note: currently hard linking saves 729.86 MiB
-#:sleep 500
+#:sleep 200
 #:print guix gc: freed 1.454,2344 MiBs
-#:sleep 3000
+#:sleep 3300
