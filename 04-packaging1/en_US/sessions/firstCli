@@ -1,4 +1,4 @@
-#:sleep 2000
+#:sleep 3000
 #:type 28 git clone https://git.savannah.gnu.org/git/guix.git
 #:sleep 2000
 #:print Cloning into 'guix'...
@@ -14,7 +14,7 @@
 #:print Resolving deltas: 100% (180032/180032), done.
 #:sleep 500
 #:type 28 cd guix
-#:sleep 4000
+#:sleep 7000
 #:type 28 guix environment --pure guix --ad-hoc coreutils findutils which
 #:sleep 11000
 #:print The following derivation will be built:
@@ -60,7 +60,7 @@
 #:sleep 4000
 #:type 28 make
 #:typeNoPrompt 55 ...............
-#:sleep 18000
+#:sleep 28000
 #:type 28 which guix
 #:sleep 750
 #:print which: no guix in (/gnu/store/ajyx7w....profile/sbin)
@@ -71,4 +71,4 @@
 #:print  --substitute-urls=URLS
 #:print  fetch substitute from URLS if they are authorized
 #:typeNoPrompt 55 ...............
-#:sleep 20000
+#:sleep 6000
