@@ -15,7 +15,7 @@
    viewBox="0 0 507.99999 285.75001"
    version="1.1"
    id="svg8"
-   inkscape:version="0.92.3 (2405546, 2018-03-11)"
+   inkscape:version="0.92.4 (5da689c313, 2019-01-14)"
    sodipodi:docname="6.svg">
   <defs
      id="defs2">
@@ -171,7 +171,7 @@
     <color-profile
        name="Artifex-PS-CMYK-Profile"
        xlink:href="/usr/share/color/icc/ghostscript/ps_cmyk.icc"
-       id="color-profile31" />
+       id="color-profile32" />
     <clipPath
        id="clipPath4501"
        clipPathUnits="userSpaceOnUse">
@@ -455,7 +455,7 @@
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
      inkscape:zoom="0.35000001"
-     inkscape:cx="1230.5448"
+     inkscape:cx="867.68767"
      inkscape:cy="454.02182"
      inkscape:document-units="px"
      inkscape:current-layer="layer1"
@@ -464,9 +464,9 @@
      borderlayer="true"
      inkscape:showpageshadow="false"
      inkscape:pagecheckerboard="true"
-     inkscape:window-width="1265"
+     inkscape:window-width="1269"
      inkscape:window-height="614"
-     inkscape:window-x="47"
+     inkscape:window-x="43"
      inkscape:window-y="27"
      inkscape:window-maximized="1"
      showguides="false" />
@@ -633,7 +633,7 @@
          id="tspan976-7"
          x="173.2244"
          y="107.56058"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:28.22222328px;font-family:'League Gothic';-inkscape-font-specification:'League Gothic';fill:#ffffff;fill-opacity:1;stroke-width:0.26458335">create a new git branch for  working</tspan></text>
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:28.22222328px;font-family:'League Gothic';-inkscape-font-specification:'League Gothic';fill:#ffffff;fill-opacity:1;stroke-width:0.26458335">create a new git branch for working</tspan></text>
   </g>
   <style
      id="style10850"
