@@ -1,4 +1,4 @@
-#:sleep 3000
+#:sleep 5000
 #:type 30 ./pre-inst-env guix lint r-aspi
 #:print fetching CVE database for 2019...
 #:sleep 500
@@ -35,4 +35,4 @@
 #:print Indenting region...done
 #:sleep 500
 #:print Done!
-#:sleep 3000
+#:sleep 1000

@@ -1,13 +1,15 @@
-#:sleep 3000
+#:sleep 1000
 #:type 30 git checkout -b branch-to-apply
 #:type 30 git checkout working-branch
+#:sleep 3000
 #:type 30 git add gnu/packages/cran.scm
-#:sleep 1000
+#:sleep 3000
 #:type 30 git commit
-#:type 55 ..............
-#:sleep 2000
+#:typeNoPrompt 55 ..............
+#:sleep 4000
 #:type 30 git format-patch -1 -o $HOME
-#:sleep 1000
+#:sleep 5000
 #:type 30 git checkout branch-to-apply
+#:sleep 2000
 #:type 30 git am $HOME/0001-gnu-Add-r-aspi.patch
-#:sleep 16000
+#:sleep 8000
