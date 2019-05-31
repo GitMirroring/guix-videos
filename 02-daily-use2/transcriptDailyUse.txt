@@ -6,7 +6,7 @@ package manager.  In this video we will explain more about the
 concepts that characterise GNU Guix and show more of the commands to
 use.  Please watch part one if you have not watched it already.  You
 can find part one at
-https://audio.video.gnu.org/guix/everyday-use-part1.webm.
+https://audio-video.gnu.org/guix/everyday-use-part1.webm.
 ----------------------------------------------------------------------
 SLIDE 5: (30 secs)
 
