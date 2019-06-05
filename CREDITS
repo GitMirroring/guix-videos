@@ -1,0 +1,22 @@
+                              -----------
+                              Guix Videos
+                              -----------
+                               June 2019
+                              -----------
+
+Creation of the Guix Videos entails the co-ordination of a number of
+programming and media production tasks.  The  major tasks are listed here
+together with acknowledgement of the contributors to the first, English
+language, iteration of the videos:
+
+* workflow design: Laura Lazzati, Ricardo Wurmus, Paul Garlick
+
+* shell scripts:
+
+* Guile scripts:   Ricardo Wurmus, Paul Garlick
+
+* slide artwork:   Laura Lazzati
+
+* narration:       Paul Garlick
+
+* sound design:    BOMO Audio <https://bomoaudio.com/>
