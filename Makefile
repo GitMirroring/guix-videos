@@ -2,6 +2,7 @@
 # Copyright © 2019 Laura Lazzati <laura.lazzati.15@gmail.com>
 # Copyright © 2019 Björn Höfling <bjoern.hoefling@bjoernhoefling.de>
 # Copyright © 2019 Paul Garlick <pgarlick@tourbillion-technology.com>
+# Copyright © 2019 Ricardo Wurmus <rekado@elephly.net>
 #
 # This file is part of GNU Guix.
 #
