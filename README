@@ -33,6 +33,16 @@ works.
 
 Videos accept being translated to other languages.
 
+* License
+
+All source code is licensed under the GNU GPL v3 or later. See COPING for
+details.
+
+Media files (including transcripts, audio files, SVG slides, translations
+and final videos) are licensed under Creative Commons
+Attribution-ShareAlike 4.0 International. See the file cc-by-sa.txt for the
+full license.
+
 * Tree
 
 The tree structure is described as follows, and, in case new videos are added, 
