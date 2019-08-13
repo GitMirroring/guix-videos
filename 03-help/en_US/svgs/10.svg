@@ -15,8 +15,8 @@
    viewBox="0 0 507.99999 285.75001"
    version="1.1"
    id="svg8"
-   inkscape:version="0.92.3 (2405546, 2018-03-11)"
-   sodipodi:docname="lastSlide.svg">
+   inkscape:version="0.92.4 (5da689c313, 2019-01-14)"
+   sodipodi:docname="6.svg">
   <defs
      id="defs2">
     <inkscape:path-effect
@@ -115,7 +115,7 @@
     <color-profile
        name="Artifex-PS-CMYK-Profile"
        xlink:href="/usr/share/color/icc/ghostscript/ps_cmyk.icc"
-       id="color-profile24" />
+       id="color-profile23" />
     <clipPath
        id="clipPath4501"
        clipPathUnits="userSpaceOnUse">
@@ -418,7 +418,7 @@
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
      inkscape:zoom="0.25"
-     inkscape:cx="955.50877"
+     inkscape:cx="388.58355"
      inkscape:cy="553.37524"
      inkscape:document-units="px"
      inkscape:current-layer="layer1"
@@ -427,9 +427,9 @@
      borderlayer="true"
      inkscape:showpageshadow="false"
      inkscape:pagecheckerboard="true"
-     inkscape:window-width="1265"
+     inkscape:window-width="1269"
      inkscape:window-height="614"
-     inkscape:window-x="47"
+     inkscape:window-x="43"
      inkscape:window-y="27"
      inkscape:window-maximized="1"
      showguides="false" />
@@ -477,14 +477,14 @@
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.76111126px;line-height:1.25;font-family:'League Gothic';-inkscape-font-specification:'League Gothic';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458335"
-       x="159.36681"
+       x="125.33344"
        y="240.46848"
        id="text977"><tspan
          sodipodi:role="line"
          id="tspan975"
-         x="159.36681"
+         x="125.33344"
          y="240.46848"
-         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:26.45833397px;font-family:'League Gothic';-inkscape-font-specification:'League Gothic Italic';fill:#ffffff;stroke-width:0.26458335">https://gnu.org/s/guix/ </tspan></text>
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:31.75px;font-family:'League Gothic';-inkscape-font-specification:'League Gothic';fill:#ffffff;stroke-width:0.26458335">https://guix.gnu.org/manual</tspan></text>
     <g
        id="g1032"
        transform="matrix(3.2608696,0,0,3.2608696,392.04348,-424.49551)"
