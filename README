@@ -93,15 +93,16 @@ the structure of it’s subdirectory must be manually created.
 $ ./create-cli-video.sh  <videoDirectory> <locale> <sessionFilename> <numberOfCLIVideo>
 
 where:
-VIDEO=name of the video’s directory,
-LOCALE_LANG=locale for which the video is being created. Default is
+videoDirectory=name of the video’s directory,
+locale=locale for which the video is being created. Default is
 en_US,
-NUMBER=number that indicates the order in which the video will be
-shown I.e. if NUMBER=2 it is the second CLI video that will be included
-in VIDEO.
+sessionFilename=file that contains commands and/or metacommands,
+numberOfCLIVideo=number that indicates the order in which the video will be
+shown I.e. if numberOfCLIVideo=2 it is the second CLI video that will be included
+in the final video.
 
-Eample: 
-$ ./createCliVideo.sh my_viideo en_US first-CLI 1
+Example: 
+$ ./createCliVideo.sh 01- en_US first-CLI 1
 
 ** Running make for Creating a Video that Shows Slides
 
