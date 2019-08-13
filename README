@@ -102,7 +102,7 @@ shown I.e. if numberOfCLIVideo=2 it is the second CLI video that will be include
 in the final video.
 
 Example: 
-$ ./createCliVideo.sh 01- en_US first-CLI 1
+$ ./create-cli-video.sh 01-installation-from-script en_US firstCli 1
 
 ** Running make for Creating a Video that Shows Slides
 
