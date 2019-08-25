@@ -383,8 +383,8 @@
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
      inkscape:zoom="0.35000001"
-     inkscape:cx="129.99132"
-     inkscape:cy="421.27905"
+     inkscape:cx="267.85171"
+     inkscape:cy="878.42189"
      inkscape:document-units="px"
      inkscape:current-layer="layer1"
      showgrid="false"
@@ -471,14 +471,14 @@
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;font-size:35.27777863px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;opacity:0.95999995;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458335"
-       x="253.92493"
+       x="253.55042"
        y="54.319248"
        id="text979"><tspan
          sodipodi:role="line"
          id="tspan977"
-         x="253.92493"
+         x="253.55042"
          y="54.319248"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:42.33333206px;font-family:'League Gothic';-inkscape-font-specification:'League Gothic';text-align:center;text-anchor:middle;fill:#232323;fill-opacity:1;stroke-width:0.26458335">Our official documentation</tspan></text>
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:31.75px;font-family:'Droid Serif';-inkscape-font-specification:'Droid Serif Bold';text-align:center;text-anchor:middle;fill:#232323;fill-opacity:1;stroke-width:0.26458335">Our official documentation</tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;font-size:21.16666794px;line-height:1.25;font-family:sans-serif;text-align:center;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458335"
@@ -492,15 +492,15 @@
          id="tspan933" /></text>
     <text
        xml:space="preserve"
-       style="font-style:normal;font-weight:normal;font-size:21.16666794px;line-height:1.25;font-family:sans-serif;text-align:center;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458335"
-       x="133.69327"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:21.16666794px;line-height:1.25;font-family:'Droid Serif';-inkscape-font-specification:'Droid Serif';text-align:center;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458335"
+       x="163.49344"
        y="222.61435"
        id="text961"><tspan
          sodipodi:role="line"
          id="tspan959"
-         x="135.98425"
+         x="163.49344"
          y="222.61435"
-         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:17.63888931px;font-family:'Droid Serif';-inkscape-font-specification:'Droid Serif Italic';fill:#ffffff;stroke-width:0.26458335">https://gnu.org/s/guix/ </tspan></text>
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:17.63888931px;font-family:'Droid Serif';-inkscape-font-specification:'Droid Serif';fill:#ffffff;stroke-width:0.26458335">https://guix.gnu.org/manual</tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;font-size:21.16666794px;line-height:1.25;font-family:sans-serif;text-align:center;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458335"
@@ -516,23 +516,23 @@
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;font-size:21.16666603px;line-height:1.25;font-family:sans-serif;text-align:center;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458335"
-       x="177.35983"
+       x="181.15814"
        y="157.28589"
        id="text961-3"><tspan
          sodipodi:role="line"
          id="tspan959-6"
-         x="177.35983"
+         x="181.15814"
          y="157.28589"
-         style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:17.63888741px;font-family:'Droid Serif';-inkscape-font-specification:'Droid Serif Italic';fill:#ffffff;stroke-width:0.26458335">https://audio-video.gnu.org/guix/</tspan></text>
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:17.63888741px;font-family:'Droid Serif';-inkscape-font-specification:'Droid Serif';fill:#ffffff;stroke-width:0.26458335">https://audio-video.gnu.org/guix/</tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;font-size:21.16666794px;line-height:1.25;font-family:sans-serif;text-align:center;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#ffbf2d;fill-opacity:1;stroke:none;stroke-width:0.26458335"
-       x="154.0264"
+       x="154.02632"
        y="127.49315"
        id="text971"><tspan
          sodipodi:role="line"
          id="tspan969"
-         x="154.0264"
+         x="154.02632"
          y="127.49315"
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'Droid Serif';-inkscape-font-specification:'Droid Serif Bold';fill:#ffbf2d;fill-opacity:1;stroke-width:0.26458335">Introductory videos:</tspan></text>
     <text
