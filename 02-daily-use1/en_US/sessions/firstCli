@@ -1,8 +1,7 @@
 #:sleep 3000
 #:type 24 guix package --install hello
 #:sleep 1000
-#:print substitute: updating substitutes from 'https://ci.guix.info'...
-#:print 100.0%
+#:print substitute: updating substitutes from 'https://ci.guix.gnu.org'... 100.0%
 #:print The following package will be installed:
 #:sleep 500
 #:print hello	2.10	/gnu/store/...-hello-2.10
@@ -21,8 +20,7 @@
 #:sleep 7000
 #:type 40 guix package --install recutils
 #:sleep 500
-#:print substitute: updating substitutes from 'https://ci.guix.info'
-#:print ... 100.0%
+#:print substitute: updating substitutes from 'https://ci.guix.gnu.org'... 100.0%
 #:print The following package will be installed:
 #:print recutils	1.7	/gnu/store/...-recutils-1.7
 #:typeNoPrompt 55 ...........
@@ -34,8 +32,7 @@
 #:print The following package will be removed:
 #:print hello	2.10	/gnu/store/...-hello-2.10
 #:sleep 500
-#:print substitute: updating substitutes from 'https://ci.guix.info'
-#:print ... 100.0%
+#:print substitute: updating substitutes from 'https://ci.guix.gnu.org'... 100.0%
 #:typeNoPrompt 55 ...........
 #:sleep 5000
 #:type 40 guix package --list-generations

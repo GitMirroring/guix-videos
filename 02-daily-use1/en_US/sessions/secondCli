@@ -6,8 +6,7 @@
 #:sleep 2500
 #:type 30 guix package --install emacs
 #:sleep 2000
-#:print substitute: updating substitutes from 'https://ci.guix.info'
-#:print ... 100.0%
+#:print substitute: updating substitutes from 'https://ci.guix.gnu.org'... 100.0%
 #:sleep 500
 #:print ^C
 #:sleep 3000

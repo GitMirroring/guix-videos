@@ -82,7 +82,7 @@
 #:sleep 10000
 #:typeRoot 55 yes
 #:sleep 4000
-#:print [ PASS ] Authorized public key for ci.guix.info
+#:print [ PASS ] Authorized public key for ci.guix.gnu.org
 #:sleep 2000
 #:print [ INFO ] cleaning up /tmp/guix.fcv
 #:sleep 1000

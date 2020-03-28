@@ -3,8 +3,7 @@
 #:type 23 ./pre-inst-env guix build r-aspi 
 #:newline
 #:sleep 2000
-#:print substitute:updating substitutes from 
-#:print 'https://ci.guix.info'... 100.0%
+#:print substitute: updating substitutes from 'https://ci.guix.gnu.org'... 100.0%
 #:sleep 1000
 #:print substituting /gnu/store/...-curl-7.63.0-doc...
 #:sleep 500
