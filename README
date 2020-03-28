@@ -9,12 +9,11 @@ $ build-video.sh
 The script’s usage is very simple. It has two modes. If no arguments are
 supplied, all the videos are created, based on the name of the existing
 subdirectories. Nevertheless, if the name of one of the directories is passed as
-an argument, only the video it includes is created. This script sets up an
-environment with the packages needed as well as uses a helper script, calls
-internally a helper script that also calls two additional scripts called
-`install-fonts.sh` and ` build-script.sh` ‘s execution might take a long time,
-so please, don't cancel it unless you want to you will find the explanation for
-each step inside these scripts.
+an argument, only the video it includes is created. This script sets
+up an environment with the packages needed and calls a helper script
+that spawns the build of each video.  The execution might take a long
+time, so please, don't cancel it unless you want to you will find the
+explanation for each step inside these scripts.
 
 If you want to delete all the videos, you can delete them by running:
 
@@ -56,7 +55,6 @@ the structure of it’s subdirectory must be manually created.
 |-build-video.sh
 |-create-cli-video.sh
 |-helper.sh
-|-install-fonts.sh
 |-screen
 |-fonts/
 |-common/
