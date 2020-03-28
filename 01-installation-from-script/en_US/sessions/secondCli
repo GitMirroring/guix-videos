@@ -3,8 +3,7 @@
 #:sleep 4000
 #:print The following package will be installed:
 #:sleep 1000
-#:print    hello	2.10	/gnu/store/md2plii4g5sk66wg9cgwc964l
-#:print 3xwhrm9-hello-2.10
+#:print    hello	2.10	/gnu/store/...-hello-2.10
 #:typeNoPrompt 80 ............................................  
 #:sleep 2000
 #:print 1 package in profile

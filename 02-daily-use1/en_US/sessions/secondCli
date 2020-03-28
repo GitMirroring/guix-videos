@@ -1,10 +1,8 @@
 #:sleep 3000
 #:type 35 guix package --list-installed
 #:sleep 500
-#:print glibc-locales	2.28	out	/gnu/store/acl2wxzzkkcjv74rlqs
-#:print wdf9p8pwddlmk-glibc-locales-2.28
-#:print recutils	1.7	out	/gnu/store/khl5kv3ldb3nh7nwz81
-#:print zil9d5nsw91aa-recutils-1.7
+#:print glibc-locales	2.28	out	/gnu/store/...-glibc-locales-2.28
+#:print recutils	1.7	out	/gnu/store/...-recutils-1.7
 #:sleep 2500
 #:type 30 guix package --install emacs
 #:sleep 2000
@@ -15,10 +13,8 @@
 #:sleep 3000
 #:type 30 guix package --list-installed
 #:sleep 500
-#:print glibc-locales	2.28	out	/gnu/store/acl2wxzzkkcjv74rl
-#:print qswdf9p8pwddlmk-glibc-locales-2.28
-#:print recutils	1.7	out	/gnu/store/khl5kv3ldb3nh7nwz81
-#:print zil9d5nsw91aa-recutils-1.7
+#:print glibc-locales	2.28	out	/gnu/store/...-glibc-locales-2.28
+#:print recutils	1.7	out	/gnu/store/...-recutils-1.7
 #:sleep 500
 #:type 35 guix package --install emacs
 #:typeNoPrompt 55 ......
@@ -27,24 +23,19 @@
 #:type 30 guix package --list-generations
 #:sleep 500
 #:print Generation 1	feb 13 2019 19:32:56
-#:print glibc-locales	2.28	out	/gnu/store/acl2wxzzkkcjv74r
-#:print lqswdf9p8pwddlmk-glibc-locales-2.28
+#:print glibc-locales	2.28	out	/gnu/store/...-glibc-locales-2.28
 #:sleep 500
 #:print Generation 2	feb 13 2019 19:57:30
-#:print + hello	2.10	out	/gnu/store/md2plii4g5sk66wg9cgwc964l3x
-#:print whrm9-hello-2.10
+#:print + hello	2.10	out	/gnu/store/...-hello-2.10
 #:sleep 500
 #:print Generation 3	feb 13 2019 20:13:25
-#:print + recutils	1.7	out	/gnu/store/khl5kv3ldb3nh7nwz81
-#:print zil9d5nsw91aa-recutils-1.7
+#:print + recutils	1.7	out	/gnu/store/...-recutils-1.7
 #:sleep 500
 #:print Generation 4	feb 13 2019 20:34:45
-#:print - hello	2.10	out	/gnu/store/md2plii4g5sk66wg9cgwc964l
-#:print 3xwhrm9-hello-2.10
+#:print - hello	2.10	out	/gnu/store/...-hello-2.10
 #:sleep 500
 #:print Generation 5	feb 14 2019 13:20:08	(current)
-#:print + emacs	26.1	out	/gnu/store/gppr8msvzgxr87psbj3w6hc07l
-#:print nnzpvx-emacs-26.1
+#:print + emacs	26.1	out	/gnu/store/...-emacs-26.1
 #:sleep 1000
 #:type 30 guix package --rollback
 #:sleep 500
@@ -53,22 +44,17 @@
 #:type 30 guix package --list-generations
 #:sleep 250
 #:print Generation 1	feb 13 2019 19:32:56
-#:print glibc-locales	2.28	out	/gnu/store/acl2wxzzkkcjv74rlqswd
-#:print f9p8pwddlmk-glibc-locales-2.28
+#:print glibc-locales	2.28	out	/gnu/store/...-glibc-locales-2.28
 #:sleep 250
 #:print Generation 2	feb 13 2019 19:57:30
-#:print + hello	2.10	out	/gnu/store/md2plii4g5sk66wg9cgwc964l
-#:print 3xwhrm9-hello-2.10
+#:print + hello	2.10	out	/gnu/store/...-hello-2.10
 #:sleep 250
 #:print Generation 3	feb 13 2019 20:13:25
-#:print + recutils	1.7	out	/gnu/store/khl5kv3ldb3nh7nwz81z
-#:print il9d5nsw91aa-recutils-1.7
+#:print + recutils	1.7	out	/gnu/store/...-recutils-1.7
 #:sleep 250
 #:print Generation 4	feb 13 2019 20:34:45	(current)
-#:print - hello	2.10	out	/gnu/store/md2plii4g5sk66wg9cgwc964l3
-#:print xwhrm9-hello-2.10
+#:print - hello	2.10	out	/gnu/store/...-hello-2.10
 #:sleep 250
 #:print Generation 5	feb 14 2019 13:20:08
-#:print + emacs	26.1	out	/gnu/store/gppr8msvzgxr87psbj3w6hc07l
-#:print nnzpvx-emacs-26.1
+#:print + emacs	26.1	out	/gnu/store/...-emacs-26.1
 #:sleep 10000

@@ -9,7 +9,7 @@
 #:type 30 ./pre-inst-env guix size r-aspi
 #:sleep 500
 #:print store item                                                       
-#:print /gnu/store/9ikcxi7r7ga584mwcqyzcgdkgm3zq8vx-r-aspi-0.2.0
+#:print /gnu/store/...-r-aspi-0.2.0
 #:sleep 500
 #:print total
 #:print 0.1 
@@ -23,7 +23,7 @@
 #:print No dependents other than itself: r-aspi@0.2.0
 #:type 30 ./pre-inst-env guix build --rounds=2 r-aspi
 #:sleep 500
-#:print /gnu/store/9ikcxi7r7ga584mwcqyzcgdkgm3zq8vx-r-aspi-0.2.0
+#:print /gnu/store/...-r-aspi-0.2.0
 #:sleep 1000
 #:type 30 etc/indent-code.el r-aspi
 #:sleep 500
