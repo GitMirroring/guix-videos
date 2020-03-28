@@ -4,7 +4,7 @@
 #:print glibc-locales	2.28	out	/gnu/store/...-glibc-locales-2.28
 #:print recutils	1.7	out	/gnu/store/...-recutils-1.7
 #:sleep 2500
-#:type 30 guix package --install emacs
+#:type 30 guix install emacs
 #:sleep 2000
 #:print substitute: updating substitutes from 'https://ci.guix.gnu.org'... 100.0%
 #:sleep 500
@@ -15,7 +15,7 @@
 #:print glibc-locales	2.28	out	/gnu/store/...-glibc-locales-2.28
 #:print recutils	1.7	out	/gnu/store/...-recutils-1.7
 #:sleep 500
-#:type 35 guix package --install emacs
+#:type 35 guix install emacs
 #:typeNoPrompt 55 ......
 #:print 3 packages in profile
 #:sleep 1000

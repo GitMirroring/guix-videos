@@ -1,5 +1,5 @@
 #:sleep 5000
-#:type 28 guix package -i hello
+#:type 28 guix install hello
 #:sleep 4000
 #:print The following package will be installed:
 #:sleep 1000
