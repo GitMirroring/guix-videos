@@ -1,7 +1,5 @@
 #:sleep 1000
-#:typeRoot 26 wget
-#:typeNoPrompt 26  https://git.savannah.gnu.org/cgit/guix.git/plain/etc
-#:typeNoPrompt 26 /guix-install.sh
+#:typeRoot 26 wget https://guix.gnu.org/install.sh
 #:sleep 6000
 #:typeRoot 24 wget https://sv.gnu.org/people/viewgpg.php?user_id=15145 \
 #:typeNoPrompt 24     -qO - | gpg --import -
@@ -21,7 +19,7 @@
 #:print 3D9A EBB
 #:newline
 #:sleep 5500
-#:typeRoot 26 bash guix-install.sh
+#:typeRoot 26 bash install.sh
 #:sleep 1000
 #:print  ***                                     ***
 #:print    *************               *************
