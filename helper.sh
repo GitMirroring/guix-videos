@@ -43,7 +43,7 @@ echo $VIDEOS
 
 for fn in $VIDEOS;do
     if [ ! -d $fn ]; then
-	exit 1
+	    exit 1
     fi
     cd $fn
     ./buildall.sh
