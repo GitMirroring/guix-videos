@@ -478,7 +478,7 @@
          id="tspan977"
          x="257.82147"
          y="54.319248"
-         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:31.75px;font-family:'Droid Serif';-inkscape-font-specification:'Droid Serif Bold';text-align:center;text-anchor:middle;fill:#232323;fill-opacity:1;stroke-width:0.26458335">freenode IRC network </tspan></text>
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:31.75px;font-family:'Droid Serif';-inkscape-font-specification:'Droid Serif Bold';text-align:center;text-anchor:middle;fill:#232323;fill-opacity:1;stroke-width:0.26458335">Libera.Chat IRC network </tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;font-size:21.16666794px;line-height:1.25;font-family:sans-serif;text-align:center;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458335"
@@ -493,17 +493,28 @@
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;font-size:21.16666794px;line-height:1.25;font-family:sans-serif;text-align:center;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458335"
-       x="192.35742"
+       x="148.35742"
        y="103.88676"
        id="text961"><tspan
          sodipodi:role="line"
          id="tspan959"
-         x="192.35742"
+         x="148.35742"
          y="103.88676"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:17.63888931px;font-family:'Droid Serif';-inkscape-font-specification:'Droid Serif';fill:#ffffff;stroke-width:0.26458335">https://freenode.net/kb/answer/registration</tspan></text>
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:17.63888931px;font-family:'Droid Serif';-inkscape-font-specification:'Droid Serif';fill:#ffffff;stroke-width:0.26458335">Previously known as Freenode</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:21.16666794px;line-height:1.25;font-family:sans-serif;text-align:center;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458335"
+       x="125.35742"
+       y="128.88676"
+       id="text960"><tspan
+         sodipodi:role="line"
+         id="tspan958"
+         x="125.35742"
+         y="128.88676"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:17.63888931px;font-family:'Droid Serif';-inkscape-font-specification:'Droid Serif';fill:#ffffff;stroke-width:0.26458335">https://libera.chat/guides/</tspan></text>
     <g
        id="g1752"
-       transform="matrix(0.64385104,0,0,0.61773772,-30.554176,42.09486)">
+       transform="matrix(0.64385104,0,0,0.61773772,-30.554176,67.494876)">
       <path
          inkscape:connector-curvature="0"
          id="path1057"
@@ -529,7 +540,7 @@
          id="tspan935" /></text>
     <g
        id="g1415"
-       transform="matrix(1.440642,0,0,2.1636225,-74.391028,-166.79854)">
+       transform="matrix(1.440642,0,0,2.1636225,-74.391028,-141.39838)">
       <path
          inkscape:connector-curvature="0"
          id="path1057-5"
@@ -543,7 +554,7 @@
     </g>
     <g
        id="g1435"
-       transform="translate(-12.700002,26.987511)">
+       transform="translate(-12.700002,52.387527)">
       <text
          id="text967-2"
          y="177.188"
@@ -563,7 +574,7 @@
          xml:space="preserve"><tspan
            style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.69999981px;font-family:'Droid Serif';-inkscape-font-specification:'Droid Serif';fill:#ffffff;stroke-width:0.26458335"
            y="192.95647"
-           x="249.4783"
+           x="249.84727"
            id="tspan965-2-3"
            sodipodi:role="line">Logging in each time you connect </tspan></text>
       <text
@@ -574,47 +585,47 @@
          xml:space="preserve"><tspan
            style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:12.69999981px;font-family:'Droid Serif';-inkscape-font-specification:'Droid Serif';fill:#ffffff;stroke-width:0.26458335"
            y="208.85516"
-           x="254.57568"
+           x="254.94464"
            id="tspan965-2-3-1"
            sodipodi:role="line">Expiration if not used for long time </tspan></text>
     </g>
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;font-size:21.16666794px;line-height:1.25;font-family:sans-serif;text-align:center;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458335"
-       x="175.96135"
-       y="135.99005"
+       x="183.96135"
+       y="161.38971"
        id="text963"><tspan
          sodipodi:role="line"
          id="tspan961"
-         x="175.96135"
-         y="135.99005"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.11111164px;font-family:'Droid Serif';-inkscape-font-specification:'Droid Serif';fill:#ffffff;stroke-width:0.26458335">official freenode documentation</tspan></text>
+         x="183.96135"
+         y="161.38971"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.11111164px;font-family:'Droid Serif';-inkscape-font-specification:'Droid Serif';fill:#ffffff;stroke-width:0.26458335">official Libera.Chat documentation</tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;font-size:21.16666794px;line-height:1.25;font-family:sans-serif;text-align:center;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458335"
        x="143.5361"
-       y="155.28802"
+       y="180.68768"
        id="text967"><tspan
          sodipodi:role="line"
          id="tspan965"
          x="143.5361"
-         y="155.28802"
+         y="180.68768"
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.11111164px;font-family:'Droid Serif';-inkscape-font-specification:'Droid Serif';fill:#ffffff;stroke-width:0.26458335">hosts our IRC channel!</tspan></text>
     <path
-       style="fill:#ffbf2d;fill-opacity:1;stroke:#ffbf2d;stroke-width:1.79226339;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Arrow1Mend-2-2)"
-       d="m 227.74985,151.01488 26.1903,-0.006"
+       style="fill:#ffbf2d;fill-opacity:1;stroke:#ffbf2d;stroke-width:1.79226;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Arrow1Mend-2-2)"
+       d="m 227.74985,176.41504 26.1903,-0.006"
        id="path1059-9-3"
        inkscape:connector-curvature="0" />
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;font-size:21.16666794px;line-height:1.25;font-family:sans-serif;text-align:center;letter-spacing:0px;word-spacing:0px;text-anchor:middle;fill:#ffbf2d;fill-opacity:1;stroke:none;stroke-width:0.26458335"
        x="346.2471"
-       y="154.7926"
+       y="180.19226"
        id="text1427"><tspan
          sodipodi:role="line"
          id="tspan1425"
-         x="348.0799"
-         y="154.7926"
+         x="348.70346"
+         y="180.19226"
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:14.11111164px;font-family:'Droid Serif';-inkscape-font-specification:'Droid Serif Bold';fill:#ffbf2d;fill-opacity:1;stroke-width:0.26458335">logged conversations:<tspan
    id="tspan116"
    style="fill:#ffffff"> </tspan></tspan></text>
@@ -622,12 +633,12 @@
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;font-size:10.58333397px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458335"
        x="288.37982"
-       y="172.38245"
+       y="197.7821"
        id="text136"><tspan
          sodipodi:role="line"
          id="tspan134"
          x="288.37982"
-         y="172.38245"
+         y="197.7821"
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.11111259px;font-family:'Droid Serif';-inkscape-font-specification:'Droid Serif';fill:#ffffff;stroke-width:0.26458335">logs.gnu.guix.org</tspan></text>
   </g>
   <style

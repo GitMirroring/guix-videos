@@ -75,13 +75,13 @@ silly questions.
 -------------------------------------------------------------------
 SLIDE 9: (32 secs )
 
-Our IRC channel is hosted on the freenode chat network. You can
+Our IRC channel is hosted on the Libera.Chat network. You can
 explore the freenode documentation on their website.  Be aware that
 our conversations are logged and the history of conversations can be
-searched.  It is necessary to register on freenode and to log in
-everytime you connect to show it is you.  If you don't use your
-nickname for a long time it will expire.  These are freenode policies.
-The policies are explained on their website together with the Channel
+searched.  It is necessary to register on Libera and to log in
+every time you connect to show it is you.  If you don't use your
+nickname for a long time it will expire.  These are Libera policies.
+The policies are explained on their website together with the channel
 guidelines for chatting.
 -------------------------------------------------------------------
 SLIDE 10: (5 secs)
